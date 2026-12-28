@@ -58,16 +58,13 @@
     "serviceCenters": {
         "antioquia-apartado-02": {
             "name": "TALLER ELECTRÓNICAS",
-            "address": "Cr 98 No 98 - 13",
+            "address": "CRA. 98 # 98 - 13 BARRIO FUNDADORES",
             "email": "tlelectronicas@hotmail.com",
             "lat": "7.8805215",
             "lng": "-76.6337237",
             "schedule": [
                 "Lun a Vie de 8:30 a.m a 5:30 p.m",
                 "Sab de 8:30 a.m a 3:00 p.m"
-            ],
-            "phone": [
-                "8151030"
             ],
             "cell": [
                 "3147504702"
@@ -80,7 +77,7 @@
         "antioquia-bello": {
             "name": "ALMACEN Y CENTRO DE REPARACIONES LA SOLUCIÓN",
             "address": "Cr 50 No 46 - 107",
-            "email": "garantiaslasolucion@gmail.com",
+            "email": "almacenlasolucion.gerencia@gmail.com",
             "lat": "6.3325761",
             "lng": "-75.5606416",
             "schedule": [
@@ -96,55 +93,37 @@
         },
         "antioquia-caucasia-01": {
             "name": "ELECTRONICA JONA",
-            "address": "CRA. 5 # 20 - 48 (BARRIO CENTRO) ",
+            "address": "CARR 5 #20-48 CAUCASIA",
             "email": "electronica2048@gmail.com",
             "lat": "7.9880731",
             "lng": "-75.1964817",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 6:00 P.M. Y",
+                "SÁBADO 8:00 A.M. A 12:00 M"
             ],
             "cell": [
                 "3127801190"
             ],
             "whatsapp": [
-                "3234578872"
+                "3127801190"
             ],
             "viewMap": "https://maps.app.goo.gl/J5a79Sf3fWYdMpU16"
         },
-        "antioquia-caucasia-02": {
-            "name": "TECNILAIR",
-            "address": "ATENCIÓN EN DOMICILIO",
-            "email": "mym.fg.06@gmail.com;",
-            "lat": "7.9786491",
-            "lng": "-75.197828",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y 2:00 p.m a 6:00 p.m"
-            ],
-            "cell": [
-                "3104893867"
-            ],
-            "whatsapp": [
-                "3104893867"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Cra.+5+%2320-48,+Caucasia,+Antioquia/@7.9880813,-75.1961606,17z/data=!4m17!1m7!3m6!1s0x8e5b6f04162e4d39:0xf19775a00099df42!2sCra.+5+%2320-48,+Caucasia,+Antioquia!3b1!8m2!3d7.9880813!4d-75.1939719!4m8!1m0!1m5!1m1!1s0x8e5b6f04162e4d39:0xf19775a00099df42!2m2!1d-75.1939719!2d7.9880813!3e3"
-        },
         "antioquia-copacabana-01": {
             "name": "DR CELLPHONE",
-            "address": "Cl 50 # 50A-24 pasaje comercial San Andresito local 111",
+            "address": "CLLE 50 NO 50A-24 PASAJE COMERCIAL SAN ANDRESITO LOCAL 111",
             "email": "dr.cellphonepro@gmail.com",
             "lat": "6.346319",
             "lng": "-75.5109467",
             "schedule": [
-                "Lun a Vie de 9:30 a.m a 7:00 p.m",
-                "Sab de 9:00 a.m a 5:00 p.m"
+                "LUNES A VIERNES 9:30 A.M. A 7:00 PM",
+                "SABADO 9:00AM A 5:00PM"
             ],
             "cell": [
-                "3017695854",
-                "3113012487"
+                "3017695854"
             ],
             "whatsapp": [
-                "3113012487"
+                "3017695854"
             ],
             "viewMap": "https://maps.app.goo.gl/bfiDoCC1AoaZUFRp8"
         },
@@ -155,8 +134,8 @@
             "lat": "6.2614437",
             "lng": "-75.5702297",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 5:00 P.M",
+                "SABADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3137567485"
@@ -166,52 +145,15 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+53+%2362-39,+Medell%C3%ADn,+La+Candelaria,+Medell%C3%ADn,+Antioquia/@6.2614437,-75.5702297,17z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x8e4428e47c65d369:0xa69145a71256e6d9!2m2!1d-75.568041!2d6.2614437"
         },
-        "antioquia-medellin-02": {
-            "name": "FAMILIAR DE REPUESTOS LTDA",
-            "address": "Cl 50 No 55 - 92, Barrio Centro",
-            "email": "familiarderepuestos@hotmail.com",
-            "lat": "6.2517881",
-            "lng": "-75.5722797",
-            "schedule": [
-                "Lun a Vie de 7:30 a.m a 6:00 p.m",
-                "Sab de 7:30 a.m a 2:00 p.m"
-            ],
-            "phone": [
-                "5116171",
-                "5112721"
-            ],
-            "cell": [
-                "3042429822"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Cl.+50+%235592,+Medell%C3%ADn,+Antioquia/@6.2520245,-75.5748753,17z/data=!4m17!1m7!3m6!1s0x8e4428fe4715ae41:0xef770129f687b9ed!2sCl.+50+%235592,+Medell%C3%ADn,+Antioquia!3b1!8m2!3d6.2520245!4d-75.5726866!4m8!1m0!1m5!1m1!1s0x8e4428fe4715ae41:0xef770129f687b9ed!2m2!1d-75.5726866!2d6.2520245!3e3"
-        },
-        "antioquia-medellin-03": {
-            "name": "AS ELECTRON",
-            "address": "Cr 80 No 44B - 101",
-            "email": "aselectronlaura@gmail.com",
-            "lat": "6.2529119",
-            "lng": "-75.6011704",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 9:00 a.m a 1:00 p.m"
-            ],
-            "cell": [
-                "3012851485"
-            ],
-            "whatsapp": [
-                "3004191372"
-            ],
-            "viewMap": "https://www.google.com/maps/place/Av.+80+%2344B-101,+Medell%C3%ADn,+Antioquia/@6.2529119,-75.6033591,17z/data=!3m1!4b1!4m5!3m4!1s0x8e442974435539b5:0x64c924ba2aabd251!8m2!3d6.2529119!4d-75.6011704"
-        },
         "antioquia-medellin-04": {
             "name": "REFRIAMIGOS",
-            "address": "Cr 53 No 62 - 39",
-            "email": "sistemas@refriamigos.com",
+            "address": "CARRERA 53 # 62 - 39, OFICINA BARRIO CHAGUALO",
+            "email": "gerencia@refriamigos.com",
             "lat": "6.2614439",
             "lng": "-75.5702308",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 5:00 P.M. Y",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "phone": [
                 "6044481585"
@@ -225,9 +167,9 @@
             "viewMap": "https://www.google.com/maps/dir//Cra.+53+%2362-39,+Medell%C3%ADn,+Antioquia/@6.2614439,-75.5702308,17z/data=!4m17!1m7!3m6!1s0x8e4428e47c65d369:0xa69145a71256e6d9!2sCra.+53+%2362-39,+Medell%C3%ADn,+Antioquia!3b1!8m2!3d6.2614439!4d-75.5680421!4m8!1m0!1m5!1m1!1s0x8e4428e47c65d369:0xa69145a71256e6d9!2m2!1d-75.5680421!2d6.2614439!3e3"
         },
         "antioquia-medellin-06": {
-            "name": "Expertos en Servicio Postventa",
-            "address": "CARRERA 56 # 1 SUR - 28",
-            "email": "gestionadministrativa@expertospostventa.com.co",
+            "name": "EXPERTOS EN SERVICIOS DE POSTVENTA S.A.S.",
+            "address": "CARRERA 56 # 1 SUR - 28 BARRIO GUAYABAL",
+            "email": "gerencia@expertospostventa.com.co",
             "lat": "6.208084",
             "lng": "-75.6065812",
             "schedule": [
@@ -238,33 +180,27 @@
                 "3208560930"
             ],
             "whatsapp": [
-                "3041290724"
+                "3208560930"
             ],
             "viewMap": "https://maps.app.goo.gl/d8xNoiKe2di5rsBj6"
         },
         "antioquia-medellin-07": {
             "name": "CENTRO DE SERVICIO OPERACIONES GENERALES SURAMERICANA",
-            "address": "CRA 48 #17-109",
-            "email": "ceposventasura@suramericaca.com.co",
+            "address": "CRA48 #17-109",
+            "email": "jpecheverri@sura.com.co",
             "lat": "6.1915044",
             "lng": "-75.5830346",
             "schedule": [
-                "LUNES A VIERNES 8:00 A.M. A 5:00 PM.",
-                "SÁBADO 8:00 A.M. A 12:00 M."
+                "LUNES A VIERNES 8:00 A.M. A 5:00 PM",
+                "SÁBADO 8:00 A.M. A 12:00 PM"
             ],
             "phone": [
                 "6044446985"
             ],
-            "cell": [
-                "3160275669"
-            ],
-            "whatsapp": [
-                "3160275669"
-            ],
             "viewMap": "https://maps.app.goo.gl/VCCJvzKuheg6rvbz5"
         },
         "antioquia-rionegro": {
-            "name": "CENTRAL SERVICE LH",
+            "name": "CENTRAL SERVICE",
             "address": "Cr 48  No. 40AC - 08; El Pinar",
             "email": "centralservicelh@hotmail.com",
             "lat": "6.148225",
@@ -283,7 +219,7 @@
         "atlantico-barranquilla-01": {
             "name": "C&M REPUESTOS Y SERVICIOS S.A.S.",
             "address": "Cl 70 No 45 - 29",
-            "email": "cymservicioalcliente@hotmail.com",
+            "email": "cymrepuestosyservicios@hotmail.com",
             "lat": "10.9925469",
             "lng": "-74.8060554",
             "schedule": [
@@ -291,36 +227,28 @@
                 "Sab de 8:00 a.m a 4:00 p.m"
             ],
             "phone": [
-                "3564010",
-                "3564080"
+                "3564010"
             ],
             "cell": [
-                "3162516309",
-                "3002179310",
-                "3016560081",
                 "3015463107"
             ],
             "whatsapp": [
-                "3015463107"
+                "3162516309"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+70+%2345-29,+Barranquilla,+Atl%C3%A1ntico/@10.9925469,-74.8060554,17z/data=!4m17!1m7!3m6!1s0x8ef42d732d47b227:0x20add48e9cee0ebf!2sCl.+70+%2345-29,+Barranquilla,+Atl%C3%A1ntico!3b1!8m2!3d10.9925469!4d-74.8038667!4m8!1m0!1m5!1m1!1s0x8ef42d732d47b227:0x20add48e9cee0ebf!2m2!1d-74.8038667!2d10.9925469!3e3"
         },
         "atlantico-barranquilla-02": {
-            "name": "LATIN ELECTRONICS",
-            "address": "Cl 70B No 41 - 154, Las Delicias",
-            "email": "serviciotecnicolatin@gmail.com",
+            "name": "LATIN ELECTRONICS DE COLOMBIA S.A.S",
+            "address": "CLL. 70B # 41 - 154",
+            "email": "gerencia@latinelectronics.co",
             "lat": "10.9895245",
             "lng": "-74.8083035",
             "schedule": [
                 "Lun a Vie de 8:00 a.m a 12:00 m y de 1:30 p.m a 5:00 p.m",
                 "Sab de 8:30 a.m a 2:00 p.m"
             ],
-            "phone": [
-                "6053689384",
-                "6053421688"
-            ],
             "cell": [
-                "3045553310"
+                "3336459323"
             ],
             "whatsapp": [
                 "3336459323"
@@ -330,27 +258,27 @@
         "atlantico-soledad-01": {
             "name": "TECNO PATOJO",
             "address": "ATENCIÓN EN DOMICILIO",
-            "email": "tecnopatojo@gmail.com;",
+            "email": "tecnopatojo@gmail.com",
             "cell": [
-                "3023359860"
+                "3116431570"
             ],
             "whatsapp": [
-                "3023359860"
+                "3116431570"
             ],
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:00 p.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. 12:00M 1:00 PM A 5:00 P.M",
+                "SABADO 8:00 A.M. 12:00M"
             ]
         },
         "bogota-01": {
-            "name": "CENTRO SERVICIO EXCLUSIVO KALLEY 68",
+            "name": "CENTRO DE SERVICIO EXCLUSIVO KALLEY 68",
             "address": "AV. CRA. 68 NO. 67C - 24",
-            "email": "csekalley68@hotmail.com",
+            "email": "armandolapuente@hotmail.com",
             "lat": "4.6745554",
             "lng": "-74.089916",
             "schedule": [
-                "Lun a Vie de 9:00 a.m a 1:00 p.m y de 2:00 p.m a 5:00 p.m",
-                "Sab 9:00 a.m a 2:00 p.m"
+                "LUNES A VIERNES DE 9:00AM A 1:00PM Y DE 2:00PM A 5:00PM",
+                "SABADO DE 9:00AM A 2:00PM"
             ],
             "phone": [
                 "6015249210"
@@ -364,17 +292,14 @@
             "viewMap": "https://www.google.com/maps/dir//Cra+68+%2367C-24,+Barrios+Unidos,+Bogot%C3%A1/@4.6745554,-74.089916,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x8e3f9b05750e5fe1:0xd63baae0f525ced2!2m2!1d-74.0873357!2d4.6745554?entry=ttu"
         },
         "bogota-02": {
-            "name": "CENTRO SERVICIO EXCLUSIVO KALLEY VENECIA",
+            "name": "CENTRO DE SERVICIO EXCLUSIVO KALLEY VENECIA",
             "address": "Cl 43D Sur N 68B - 63 Barrio las Delicias",
-            "email": "csekalley@hotmail.com",
+            "email": "armandolapuente@hotmail.com",
             "lat": "4.6745554",
             "lng": "-74.089916",
             "schedule": [
-                "Lun a Vie de 9:00 a.m a 5:00 p.m",
-                "Sab 9:00 a.m a 2:00 p.m"
-            ],
-            "phone": [
-                "6015313346"
+                "LUNES A VIERNES 09:00AM A 5:00 P.M",
+                "SÁBADO 09:00 A.M. A 2:00 P.M"
             ],
             "cell": [
                 "3012901623"
@@ -384,43 +309,27 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra+68+%2367C-24,+Barrios+Unidos,+Bogot%C3%A1/@4.6745554,-74.089916,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x8e3f9b05750e5fe1:0xd63baae0f525ced2!2m2!1d-74.0873357!2d4.6745554?entry=ttu"
         },
-        "bogota-03": {
-            "name": "SERVITEC JRS",
-            "address": "Cl 68D BIS A Sur No 63 – 85, Conjunto Residencial Casa Grande, Manzana 2, Casa 196, Barrio El Ensueño",
-            "email": "servitecjrscaskalley@hotmail.com",
-            "lat": "4.5810705",
-            "lng": "-74.1624395",
-            "schedule": [
-                "Lun a Vie de 9:00 a.m a 1:00 p.m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 9:00 a.m a 1:00 p.m"
-            ],
-            "cell": [
-                "3012901623",
-                "3155357357"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Calle+68d+Bis+A+Sur,+Comuna+Cdad.+Bol%C3%ADvar,+Bogot%C3%A1/@4.5810705,-74.1624395,17z/data=!4m17!1m7!3m6!1s0x8e3f9f0526bb755d:0xc647039746903fae!2sCalle+68d+Bis+A+Sur,+Comuna+Cdad.+Bol%C3%ADvar,+Bogot%C3%A1!3b1!8m2!3d4.5810705!4d-74.1602508!4m8!1m0!1m5!1m1!1s0x8e3f9f0526bb755d:0xc647039746903fae!2m2!1d-74.1602508!2d4.5810705!3e3"
-        },
         "bogota-04": {
             "name": "AS ELECTRON BOGOTA",
             "address": "Cl 138 # 46 - 06 Prado Pinzón",
-            "email": "ASELECTRON.SERVICIO@GMAIL.COM",
+            "email": "aselectrongerencia@hotmail.com",
             "lat": "4.7240043",
             "lng": "-74.0549974",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 9:00 a.m a 12:30 p.m"
+                "LUNES A VIERNES 8:00AM A 5:00PM",
+                "SABADO 9:00AM A 12:30PM"
             ],
             "cell": [
                 "3108865746"
             ],
             "whatsapp": [
-                "3018045093"
+                "3108865746"
             ],
             "viewMap": "https://maps.app.goo.gl/NvWRv3UGAdHhy5rF6"
         },
         "bogota-07": {
             "name": "Licuaollas",
-            "address": "Cl 12 No. 9-86 Lc 139",
+            "address": "CLL. 12 # 9-86 LOCAL 139",
             "email": "serviciotecnico@almacenlicuaollas.com",
             "lat": "4.6008101",
             "lng": "-74.0795184",
@@ -436,31 +345,30 @@
             "viewMap": "https://www.google.com/maps/place/Cl.+12+%23%239-86,+Bogot%C3%A1/@4.6008101,-74.0795184,17z/data=!3m1!4b1!4m5!3m4!1s0x8e3f9909e0c956ef:0xd4b90e10a0231c07!8m2!3d4.6008101!4d-74.0773297?hl=es"
         },
         "bogota-09": {
-            "name": "GOOD SERVICE COMPANY SAS",
+            "name": "GOOD SERVICE COMPANY",
             "address": "Calle 1 sur # 72-86",
-            "email": "goodservicevisitas@gamil.com",
+            "email": "administrativo@goodservice.com.co",
             "lat": "4.6227456",
             "lng": "-74.1423847",
             "schedule": [
                 "Lun a Vie de 7:30 a.m a 4:30 p.m"
             ],
             "cell": [
-                "3146589119",
-                "3186188098"
+                "3146589119"
             ],
             "whatsapp": [
-                "3186188098"
+                "3146589119"
             ],
             "viewMap": "https://maps.app.goo.gl/TbWivguSqadkB2eDA"
         },
         "bogota-10": {
             "name": "NEO GROUP SAS",
             "address": "AV. CRA 50 # 22-41 LOCAL 105",
-            "email": "info@neo-group.net",
+            "email": "gerencia@neo-group.net",
             "lat": "4.6366895",
             "lng": "-74.1027836",
             "schedule": [
-                "Lun a Vie de 9:00 a.m a 5:00 p.m"
+                "LUNES A VIERNES 09:00AM A 5:00 P.M"
             ],
             "phone": [
                 "6018418403"
@@ -469,13 +377,13 @@
         },
         "bogota-11": {
             "name": "ELECTRONICA Y MONTAJES",
-            "address": "Cl 9 No 29 - 25 Local 201 Ricaurte",
+            "address": "CALLE 9 NO. 29-41, SEGUNDO PISO",
             "email": "csa@electronicaymontajes.com",
             "lat": "4.6090445",
             "lng": "-74.0976709",
             "schedule": [
-                "Lun a Vie de 9:30 a.m a 1:00 p.m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 10:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 9:30 A.M. A 1:00 P.M. Y 2:00 PM A 5:00 PM",
+                "SABADO 10:00AM A 1:00PM"
             ],
             "phone": [
                 "6012773314"
@@ -489,40 +397,32 @@
             "viewMap": "https://www.google.com/maps/dir//Cl.+9+%2329-25,+Bogot%C3%A1/@4.6090445,-74.0976709,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8e3f996b6496b25b:0xeecb7b9b8acaed2!2m2!1d-74.095096!2d4.6090445!3e0?entry=ttu"
         },
         "bogota-12": {
-            "name": "HOME SERVICE DE COLOMBIA S.A.S",
+            "name": "HOME SERVICE DE COLOMBIA S.A.S BOGOTA",
             "address": "Av 1 de Mayo # 51D - 45 Sur",
-            "email": "homeserviceserv25@gmail.com",
+            "email": "admhomeservice@gmail.com; nubiahomeservice@gmail.com;homeservicebogota22@gmail.com",
             "lat": "4.6048601",
             "lng": "-74.127649",
             "schedule": [
-                "Lun y Vie de 8:00 a.m a 4:00 p.m",
-                "Mar a Jue de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 2:00 p.m"
-            ],
-            "phone": [
-                "6017660611"
+                "LUNES Y VIERNES 8:00 AM A 4:00 PM - MARTES A JUEVES 8:00 AM A 5:00 PM -",
+                "SABADO 8:00 AM A 2:00 PM"
             ],
             "cell": [
-                "3102290559",
-                "3138307225"
+                "3102290559"
             ],
             "whatsapp": [
-                "3138307225"
+                "3102290559"
             ],
             "viewMap": "https://maps.app.goo.gl/sdJUY1q4FLgCLz587"
         },
         "bolivar-cartagena-02": {
             "name": "ELECTRÓNICA ESPECIALIZADA",
-            "address": "Villa Sandra, Manzana C, Lote 19, Piso 2",
+            "address": "BARRIO LOS ALPES, TRANSVERSAL 74 #31G-29, PISO 2. ENTRANDO POR LA DISCOTECA LA TIMBA, DERECHO AL FONDO, ANTES DE LLEGAR AL CONJUNTO TORRE DE LOS ALPES",
             "email": "electronicaespecializada2002@yahoo.com",
             "lat": "10.3933995",
             "lng": "-75.489651",
             "schedule": [
-                "Lun a Vie de 9:00 a.m a 12:00 m y de 2:30 p.m a 5:00 p.m",
-                "Sab de 9:30 a.m a 12:00 m"
-            ],
-            "phone": [
-                "6611574"
+                "LUNES A VIERNES 9:00 A.M. - 12:00 M. Y 2:30 P.M. - 5:00 P.M. Y",
+                "SÁBADO 9:30 A.M. - 12:00 P.M"
             ],
             "cell": [
                 "3235812790"
@@ -539,12 +439,11 @@
             "lat": "10.3920068",
             "lng": "-75.4903188",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES DE 8:00 A 12:00 Y DE 2:00 PM A 6:00 PM -",
+                "SABADOS 8:00 A.M A 1:00 PM"
             ],
             "cell": [
-                "3214638863",
-                "3183041748"
+                "3214638863"
             ],
             "whatsapp": [
                 "3214638863"
@@ -558,8 +457,8 @@
             "lat": "5.8252991",
             "lng": "-73.0375067",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 9:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 PM. Y 2:00 P.M. A 6:00 P.M",
+                "SABADO 9:00 AM 1:00 PM"
             ],
             "cell": [
                 "3114524574"
@@ -593,12 +492,11 @@
             "lat": "5.8260589",
             "lng": "-73.0379918",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 1:00 p.m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 1:00 P.M. - 2:00 P.M. A 5:00 P.M. Y",
+                "SÁBADO 8:00A.M. A 12:00 P.M"
             ],
             "cell": [
-                "3102191633",
-                "3135597527"
+                "3102191633"
             ],
             "whatsapp": [
                 "3102191633"
@@ -606,19 +504,17 @@
             "viewMap": "https://www.google.com/maps/dir//Cl.+13+%2316-28,+Duitama,+Boyac%C3%A1/@5.8260589,-73.0379918,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8e6a3f0b4d449b27:0x9444769314c6625e!2m2!1d-73.0354169!2d5.8260589!3e0?entry=ttu"
         },
         "boyaca-tunja-01": {
-            "name": "HOME SERVICE DE COLOMBIA S.A.S",
-            "address": "Tv 5 No 67B - 16 Barrio Muiscas",
-            "email": "admonkalleyhometunja@gmail.com",
+            "name": "HOME SERVICE DE COLOMBIA S.A.S TUNJA",
+            "address": "TRANSVERSAL 5 N 67B-16 BARRIO MUISCAS",
+            "email": "tunja@homeservicecolombia.com.co; admonhomeservice2021@gmail.com",
             "lat": "5.5700644",
             "lng": "-73.3453543",
             "schedule": [
-                "Lun y Vie de 8:00 a.m a 4:00 p.m",
-                "Mar a Jue de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 2:00 p.m"
+                "LUNES A VIERNES 8:00AM A 5:00PM",
+                "SABADO 8:00AM A 2:00PM"
             ],
             "cell": [
-                "3124725102",
-                "3124683316"
+                "3124725102"
             ],
             "whatsapp": [
                 "3124725102"
@@ -635,8 +531,7 @@
                 "Lun a Vie de 8:00 a.m a 4:00 p.m"
             ],
             "cell": [
-                "3103512135",
-                "3182997454"
+                "3103512135"
             ],
             "whatsapp": [
                 "3103512135"
@@ -645,19 +540,19 @@
         },
         "cesar-aguachica": {
             "name": "TECNIELECTRONIC AGUACHICA",
-            "address": "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 6:00 P.M. SÁBADO 8:00 A.M. A 12:00 P.M.",
-            "email": "tecnielectronicdeaguachica@hotmail.com",
+            "address": "CLL. 3 # 23-73",
+            "email": "wilfrido.pena@hotmail.com",
             "lat": "8.3091902",
             "lng": "-73.6218547",
             "cell": [
-                "3185777112"
+                "3202169304"
             ],
             "whatsapp": [
-                "3185777112"
+                "3202169304"
             ],
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 2:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "viewMap": "https://www.google.com/maps/search/Cl.+3+%2323-73,+Aguachica,+Cesar/@8.3091902,-73.6218547,15z/data=!3m1!4b1"
         },
@@ -674,7 +569,7 @@
                 "3117782311"
             ],
             "whatsapp": [
-                "3145139509"
+                "3117782311"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+27,+Bosconia,+Cesar/@9.9785141,-73.8936281,17z/data=!4m17!1m7!3m6!1s0x8e5f93a0dcd5b32d:0xa15ae771462059fc!2sCl.+27,+Bosconia,+Cesar!3b1!8m2!3d9.9785141!4d-73.8914394!4m8!1m0!1m5!1m1!1s0x8e5f93a0dcd5b32d:0xa15ae771462059fc!2m2!1d-73.8914394!2d9.9785141!3e3"
         },
@@ -686,9 +581,6 @@
             "lng": "-74.0602611",
             "schedule": [
                 "Lun a Vie de 9:00 a.m a 6:00 p.m"
-            ],
-            "phone": [
-                "8631062"
             ],
             "cell": [
                 "3013121526"
@@ -711,19 +603,19 @@
                 "3174111911"
             ],
             "whatsapp": [
-                "3213360193"
+                "3174111911"
             ],
             "viewMap": "https://maps.app.goo.gl/7WZUGbrRg6Y49oePA"
         },
         "cundinamarca-girardot": {
             "name": "SR. FRIO",
-            "address": "Cl 20 # 16 -36",
+            "address": "Carrera 18 #12-39, barrio Centenario",
             "email": "csa.sr.frio@gmail.com",
             "lat": "4.608543",
             "lng": "-74.0787834",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 PM A 6:00 PM",
+                "SABADO 8:00AM A 12:00PM"
             ],
             "cell": [
                 "3502866214"
@@ -736,7 +628,7 @@
         "cundinamarca-sesquile": {
             "name": "REPARARMITV.COM",
             "address": "CALLE 4A # 6-53",
-            "email": "analista@repararmitv.com",
+            "email": "soporte@repararmitv.com",
             "lat": "5.0442224",
             "lng": "-73.7976528",
             "schedule": [
@@ -768,66 +660,27 @@
                 "3158853951"
             ],
             "whatsapp": [
-                "3208401792"
+                "3158853951"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+18+%2310-80,+Florencia,+Caquet%C3%A1/@1.6182266,-75.6156473,17z/data=!4m17!1m7!3m6!1s0x8e244e046d5e9c71:0x8dea1346432c760a!2sCl.+18+%2310-80,+Florencia,+Caquet%C3%A1!3b1!8m2!3d1.6182266!4d-75.6134586!4m8!1m0!1m5!1m1!1s0x8e244e046d5e9c71:0x8dea1346432c760a!2m2!1d-75.6134586!2d1.6182266!3e3"
-        },
-        "caqueta-florencia-02": {
-            "name": "TALLER REFRIEMBOBINADO J.E.D. ",
-            "address": "Cl 18A No 18A - 25, Centro",
-            "email": "j.abasto@hotmail.com",
-            "lat": "1.6195122",
-            "lng": "-75.6133787",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:30 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
-            ],
-            "phone": [
-                "4352808"
-            ],
-            "cell": [
-                "3134507700"
-            ],
-            "viewMap": "https://www.google.com/maps/search/Cl.+18a+%2318a-25,+Florencia,+Caquet%C3%A1/@1.6195122,-75.6133787,17z/data=!3m1!4b1"
         },
         "caqueta-florencia-03": {
             "name": "SERVICIO PHILIPS SERVIPLUS",
             "address": "CALLE 18 # 12-20 CENTRO",
-            "email": "Armurcu@yahoo.com",
+            "email": "armurcu@gmail.com",
             "lat": "1.6179005",
             "lng": "-75.6169914",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 M"
             ],
             "cell": [
-                "3142387624",
-                "3173024976",
-                "3152898929"
+                "3173024976"
             ],
             "whatsapp": [
-                "3142387624"
+                "3173024976"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+18+%2312-20,+Florencia,+Caquet%C3%A1/@1.6179005,-75.6169914,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x8e244e0420c64e51:0x7a9edb077cf32951!2m2!1d-75.6148027!2d1.6179005"
-        },
-        "caqueta-san-vicente-caguan-01": {
-            "name": "EL PUNTO ELECTRONICO",
-            "address": "CRA. 7 # 6A-41",
-            "email": "elpuntoelectronico1@hotmail.com",
-            "lat": "2.1146253",
-            "lng": "-74.773298",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:30 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
-            ],
-            "cell": [
-                "3124653990",
-                "3112805252"
-            ],
-            "whatsapp": [
-                "3124653990"
-            ],
-            "viewMap": "https://maps.app.goo.gl/NtbAUwBmLMFwVnem9"
         },
         "caldas-dorada": {
             "name": "MCALLISTER EMPRESAS",
@@ -849,12 +702,12 @@
         "caldas-manizales": {
             "name": "ENLACE DIGITAL",
             "address": "Cl 60 No 25 - 51",
-            "email": "enlacedigitalmanizales@hotmail.com",
+            "email": "edmgerencia@hotmail.es",
             "lat": "5.0587887",
             "lng": "-75.4920236",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 6 :00 P.MY",
+                "SABADOS 8:00 A.M. A 12 M"
             ],
             "cell": [
                 "3128432870"
@@ -867,12 +720,12 @@
         "cordoba-lorica": {
             "name": "ELECTRONICA MR",
             "address": "Cr 30 No 17 - 10, Barrio 6 de Enero",
-            "email": "laureanomiguel@hotmail.com",
+            "email": "Milaure25@gmail.com",
             "lat": "9.2391506",
             "lng": "-75.8126513",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 9:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y DE 2:00 P.M. A 5:00 P.M",
+                "SÁBADO 9:00 A.M. A 1:00P.M"
             ],
             "cell": [
                 "3114334673"
@@ -885,7 +738,7 @@
         "cordoba-monteria-01": {
             "name": "DYM",
             "address": "Cl 24 No 9 - 68 CHUCURUBI",
-            "email": "servicios@dym.com.co",
+            "email": "administrativo@dym.com.co",
             "lat": "8.7504515",
             "lng": "-75.8858853",
             "schedule": [
@@ -896,19 +749,19 @@
                 "3205661396"
             ],
             "whatsapp": [
-                "3205661394"
+                "3205661396"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+24+%239-68,+Monter%C3%ADa,+C%C3%B3rdoba/@8.7504515,-75.8858853,17z/data=!4m17!1m7!3m6!1s0x8e5a2fe40a5e3cd7:0xfc785eee3e8f81aa!2zQ2wuIDI0ICM5LTY4LCBNb250ZXLDrWEsIEPDs3Jkb2Jh!3b1!8m2!3d8.7504515!4d-75.8836966!4m8!1m0!1m5!1m1!1s0x8e5a2fe40a5e3cd7:0xfc785eee3e8f81aa!2m2!1d-75.8836966!2d8.7504515!3e3"
         },
         "cordoba-monteria-02": {
-            "name": "CLÍNICA DIGITAL",
-            "address": "Cl 46 No 3 - 48, Barrio Laureles 2",
-            "email": "martin.alvarez@clinicadigitalmonteria.com",
+            "name": "CLINICA DIGITAL S.A.S",
+            "address": "CLL. 46N # 3 - 48 (BARRIO LAURELES 2) ZONA INDUSTRIAL",
+            "email": "fernando.franco@clinicadigitalmonteria.com",
             "lat": "8.7657195",
             "lng": "-75.8782956",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 5:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3215412532"
@@ -931,7 +784,7 @@
                 "3192324891"
             ],
             "whatsapp": [
-                "3104650693"
+                "3192324891"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+6+%2335-73,+Monter%C3%ADa,+C%C3%B3rdoba/@8.7587926,-75.8829628,17z/data=!4m17!1m7!3m6!1s0x8e5a2fe919442aa9:0xf2cf749662c32c31!2zQ3JhLiA2ICMzNS03MywgTW9udGVyw61hLCBDw7NyZG9iYQ!3b1!8m2!3d8.7587926!4d-75.8807741!4m8!1m0!1m5!1m1!1s0x8e5a2fe919442aa9:0xf2cf749662c32c31!2m2!1d-75.8807741!2d8.7587926!3e3"
         },
@@ -942,8 +795,8 @@
             "lat": "7.9803094",
             "lng": "-75.4206136",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 AM A 5:00 PM",
+                "SÁBADO 8:00 A.M. A 01:00 M"
             ],
             "cell": [
                 "3145609795"
@@ -960,7 +813,7 @@
             "lat": "8.4078191",
             "lng": "-75.5806225",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:00 p.m a 6:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 1:00 P.M. A 6:00 P.M"
             ],
             "cell": [
                 "3175944650"
@@ -980,9 +833,6 @@
                 "Lun a Vie de 8:00 a.m a 6:00 p.m",
                 "Sab de 8:00 a.m a 12:30 m"
             ],
-            "phone": [
-                "8383089"
-            ],
             "cell": [
                 "3155503862"
             ],
@@ -994,7 +844,7 @@
         "cauca-popayan-02": {
             "name": "SILICON",
             "address": "Cl 6 No 15 - 35",
-            "email": "servicioalcliente2@silicon.com.co",
+            "email": "gerencia@silicon.com.co",
             "lat": "2.4430031",
             "lng": "-76.6163932",
             "schedule": [
@@ -1010,56 +860,53 @@
             "viewMap": "https://www.google.com/maps/dir//Cl.+6+%2315-35,+Popay%C3%A1n,+Cauca/@2.4430031,-76.6163932,17z/data=!4m17!1m7!3m6!1s0x8e30031712f47047:0x29ea1b066b9668c1!2sCl.+6+%2315-35,+Popay%C3%A1n,+Cauca!3b1!8m2!3d2.4430031!4d-76.6142045!4m8!1m0!1m5!1m1!1s0x8e30031712f47047:0x29ea1b066b9668c1!2m2!1d-76.6142045!2d2.4430031!3e3"
         },
         "casanare-yopal-03": {
-            "name": "HOME SERVICE DE COLOMBIA S.A.S",
-            "address": "Cl 24 No 29 - 19",
-            "email": "admhomeservice@gmail.com",
+            "name": "HOME SERVICE DE COLOMBIA S.A.S YOPAL",
+            "address": "CALLE 24 N 29-19 BARRIO CARIBABARE",
+            "email": "homeservicesedeyopal@gmail.com",
             "lat": "5.3402219",
             "lng": "-72.3882306",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 2:00 p.m"
+                "LUNES A VIERNES 8:00AM A 5:00PM",
+                "SABADO 8:00AM A 2:00PM"
             ],
             "cell": [
-                "3157385366",
-                "3102296139"
+                "3157385366"
             ],
             "whatsapp": [
                 "3157385366"
             ],
-            "viewMap": "https://www.google.com/maps/dir//Cl.+24+%2329a11,+Yopal,+Casanare/@5.3402526,-72.388291,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8e6b0dac8b04ff61:0x676de055050706cd!2m2!1d-72.3857161!2d5.3402526!3e0?entry=ttu"
+            "viewMap": "https://www.google.com/maps/dir//Cl.+24+%2329a11,+Yopal,+Casanare/@5.3402526,-72.388291,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8e6b0dac8b04ff61:0x676de055050706cd!2m2!1d-72.3857161!2d5.3402526!3e0?entry=ttu",
+            "phone": [
+                "6333988"
+            ]
         },
         "cesar-valledupar-01": {
             "name": "TECNOLOGIA AVANZADA EUR",
-            "address": "Cr 11 No 13 - 20, Barrio Obrero",
+            "address": "CRA. 11 N 13-20 BARRIO OBRERO",
             "email": "electronicaavanzadaeur@gmail.com",
             "lat": "10.4785641",
             "lng": "-73.2515183",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:00 p.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 1:00 PM A 5:00PM",
+                "SABADO 8:00AM A 1:00PM"
             ],
             "cell": [
-                "3188326312",
-                "3004882954",
-                "3160412339"
+                "3188326312"
             ],
             "whatsapp": [
-                "3004882954"
+                "3188326312"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+11+%2313-20,+Valledupar,+Cesar/@10.4785641,-73.253707,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x8e8ab9b5bd629ce5:0x685d6b3aa3d27418!2m2!1d-73.2515183!2d10.4785588?hl=es"
         },
         "cesar-valledupar-02": {
             "name": "SERVIMASTER C.S.A.",
-            "address": "Cr 13 No 17 - 27, Barrio Gaitán",
+            "address": "CRA. 13 NO. 18 - 06(BARRIO GAITAN)",
             "email": "servimastercsa@gmail.com",
             "lat": "10.4705406",
             "lng": "-73.251086",
             "schedule": [
-                "Lun a Vie de 8:30 a.m a 12:00 m y 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
-            ],
-            "phone": [
-                "5622427"
+                "LUNES A VIERNES 8:30 A.M. A 12:00 P.M. Y 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3165202462"
@@ -1071,13 +918,13 @@
         },
         "choco-quibdo": {
             "name": "SERVISYSTEM",
-            "address": "CARRERA 5 # 27-35 B",
-            "email": "servisystem.com@gmail.com",
+            "address": "CARRERA 5TA # 27-35 B/ CESAR CONTO SEGUNDO PISO AL LADO DEL PUNTO DE SERVIENTREGA",
+            "email": "0",
             "lat": "5.691936",
             "lng": "-76.6616439",
             "schedule": [
-                "Lun a Vie de 8:30 a.m a 11:30 m y de 2:30 p.m a 5:00 p.m",
-                "Sab de 9:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:30 A.M. A 11:30 M. Y 2:30 P.M. A 5:00 P.M",
+                "SÁBADO 9:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3218871988"
@@ -1090,17 +937,17 @@
         "guajira-rioacha": {
             "name": "López Digital",
             "address": "CARRERA 33A # 28B-36",
-            "email": "csald68@gmail.com",
+            "email": "csalopezd05@gmail.com",
             "lat": "11.529513",
             "lng": "-72.9264303",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:00 p.m"
+                "LUNES A VIERNES 8:00 AM - 12:00 PM 2:00 PM - 5:00 PM"
             ],
             "cell": [
                 "3014273798"
             ],
             "whatsapp": [
-                "3107168734"
+                "3014273798"
             ],
             "viewMap": "https://maps.app.goo.gl/V7Ec3JcBemt4h31Y7"
         },
@@ -1117,7 +964,10 @@
             "cell": [
                 "3124213264"
             ],
-            "viewMap": "https://maps.app.goo.gl/QXC2LsCjLC3dtktA6"
+            "viewMap": "https://maps.app.goo.gl/QXC2LsCjLC3dtktA6",
+            "whatsapp": [
+                "3124213264"
+            ]
         },
         "huila-neiva-01": {
             "name": "TECNIMASTER ELECTRÓNICA",
@@ -1126,8 +976,8 @@
             "lat": "2.9313579",
             "lng": "-75.2951596",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y DE 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 1:00 P.M"
             ],
             "phone": [
                 "8721065"
@@ -1147,8 +997,8 @@
             "lat": "2.9386958",
             "lng": "-75.2924532",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 1:00 P.M"
             ],
             "cell": [
                 "3174341364"
@@ -1160,46 +1010,29 @@
         },
         "huila-pitalito": {
             "name": "SERVICIO TECNICO BETA & COLOR'S",
-            "address": "Cr 2 No 7 - 72",
+            "address": "CARRERA 2 # 7-72 BARRIO AGUABLANCA CENTRO",
             "email": "luisalfonso111@hotmail.com",
             "lat": "1.8521322",
             "lng": "-76.0456397",
             "schedule": [
-                "Lun a Sab de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 6:00 P.M"
             ],
             "cell": [
                 "3132620088"
             ],
             "whatsapp": [
-                "3138029824"
+                "3132620088"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+2+%237-72,+Pitalito,+Huila/@1.8521322,-76.0456397,17z/data=!4m17!1m7!3m6!1s0x8e250b7e699203a5:0xafc01101d18d793d!2sCra.+2+%237-72,+Pitalito,+Huila!3b1!8m2!3d1.8521322!4d-76.043451!4m8!1m0!1m5!1m1!1s0x8e250b7e699203a5:0xafc01101d18d793d!2m2!1d-76.043451!2d1.8521322!3e3"
-        },
-        "magdalena-cienaga": {
-            "name": "SISTRONIC CIENAGA",
-            "address": "Cl 7 No 12 - 38, Lc 1 y 2",
-            "email": "sistronics-738@hotmail.com",
-            "lat": "11.0127931",
-            "lng": "-74.2525561",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:30 m y de 2:00 p.m a 7:00 p.m",
-                "Sab de 8:00 a.m a 2:00 p.m"
-            ],
-            "cell": [
-                "3163895794",
-                "3006489482"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Cl.+7+%2312-38,+Ci%C3%A9naga,+Magdalena/@11.0127931,-74.2525561,17z/data=!4m17!1m7!3m6!1s0x8ef455d855ae1895:0x5fad61f2c7332986!2sCl.+7+%2312-38,+Ci%C3%A9naga,+Magdalena!3b1!8m2!3d11.0127931!4d-74.2503674!4m8!1m0!1m5!1m1!1s0x8ef455d855ae1895:0x5fad61f2c7332986!2m2!1d-74.2503674!2d11.0127931!3e3"
         },
         "magdalena-banco": {
             "name": "N&L SOLUCIONES",
             "address": "Cr 2A No 13 - 10, La Candelaria",
-            "email": "info@nylsoluciones.com",
+            "email": "garantias.csa@gmail.com",
             "lat": "9.003507",
             "lng": "-73.9913737",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y 2:00 p.m a 4:30 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
+                "LUNES A VIERNES 8:00 A.M.12:00 PM Y 2:00 PM A 4:30 P.M"
             ],
             "cell": [
                 "3145434121"
@@ -1211,8 +1044,8 @@
         },
         "magdalena-fundacion": {
             "name": "SERVIELECTRONIC DE FUNDACIÓN",
-            "address": "Cr 7A No 6 - 30, Lc 2",
-            "email": "servielectronicdefundacion@hotmail.com",
+            "address": "CRA. 7 A # 6-30 (LOCAL 2)",
+            "email": "servielectronicdefundacion@gmail.com",
             "lat": "10.5224787",
             "lng": "-74.187285",
             "schedule": [
@@ -1229,8 +1062,8 @@
         },
         "magdalena-santamarta": {
             "name": "TECNOSERVICIO S.A.S.",
-            "address": "Cl 15 No 6 - 56, Centro",
-            "email": "tecnoservicios.sas@gmail.com",
+            "address": "CLL 15 # 6 - 56 BARRIO CENTRO",
+            "email": "angycgutierrez@hotmail.com",
             "lat": "11.2438113",
             "lng": "-74.2112064",
             "schedule": [
@@ -1241,19 +1074,19 @@
                 "3152296330"
             ],
             "whatsapp": [
-                "3007586420"
+                "3152296330"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+15+%236-56,+Santa+Marta,+Magdalena/@11.2438113,-74.2112064,17z/data=!4m17!1m7!3m6!1s0x8ef4f5652a434189:0x1f766fddfa08d8c8!2sCl.+15+%236-56,+Santa+Marta,+Magdalena!3b1!8m2!3d11.2438113!4d-74.2090177!4m8!1m0!1m5!1m1!1s0x8ef4f5652a434189:0x1f766fddfa08d8c8!2m2!1d-74.2090177!2d11.2438113!3e3"
         },
         "magdalena-santamarta-2": {
             "name": "REFRISER S.A.S",
             "address": "Cl 15 # 7-98 CENTRO",
-            "email": "REFRISERMAR@HOTMAIL.COM",
+            "email": "kepaola23@gmail.com",
             "lat": "11.2424615",
             "lng": "-74.209561",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 PM A 6:00 PM Y",
+                "SABADOS 8:00 A.M. A 1:00 P.M"
             ],
             "cell": [
                 "3136365427"
@@ -1270,8 +1103,8 @@
             "lat": "4.1057525",
             "lng": "-73.649839",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:30 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 5:30 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3053832096"
@@ -1280,27 +1113,6 @@
                 "3053832096"
             ],
             "viewMap": "https://www.google.com/maps/place/Cra.+32+%236a-37,+Villavicencio,+Meta/@4.1232845,-73.6321313,17z/data=!3m1!4b1!4m5!3m4!1s0x8e3e2e6acdf10ba9:0xaa10a6eb31f1b04e!8m2!3d4.1232845!4d-73.6299426"
-        },
-        "narino-pasto-01": {
-            "name": "SERVICIO TECNICO N&V",
-            "address": "Cl 13 No 24 - 55, Barrio Santiago",
-            "email": "csanyv2018@gmail.com",
-            "lat": "1.2125486",
-            "lng": "-77.2852181",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:30 m"
-            ],
-            "phone": [
-                "6027242579"
-            ],
-            "cell": [
-                "3115793881"
-            ],
-            "whatsapp": [
-                "3154378381"
-            ],
-            "viewMap": "https://www.google.com/maps/search/Cl.+13+%2324-55,+Pasto,+Nari%C3%B1o/@1.2135252,-77.3122422,13z/data=!3m1!4b1"
         },
         "narino-pasto-02": {
             "name": "TV ELECTRONIC`S",
@@ -1326,15 +1138,14 @@
             "lat": "1.2224999",
             "lng": "-77.2876348",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
-                "3178113264",
                 "3233457928"
             ],
             "whatsapp": [
-                "3178113264"
+                "3233457928"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+16c+%2339+-+11,+Pasto,+Nari%C3%B1o/@1.2224999,-77.2876348,18.4z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8e2ed38084412063:0xb252dcba569a05f1!2m2!1d-77.2869592!2d1.222682!3e3"
         },
@@ -1342,8 +1153,8 @@
             "name": "SET ELECTRONISC MB",
             "address": "Calle Popayán Frente al Colegio Santa Teresita",
             "email": "setelectroniscmbtumaco@hotmail.com",
-            "lat": "pendiente",
-            "lng": "pendiente",
+            "lat": "1.8106885",
+            "lng": "-78.7694829",
             "schedule": [
                 "lunes a viernes de 8 A.M a12 P.M y 2 a 6 PM. - sábado de 8.30 AM hasta las 2 PM - Festivos de 8 AM. a 12 PM"
             ],
@@ -1353,7 +1164,7 @@
             "whatsapp": [
                 "3117012612"
             ],
-            "viewMap": "pendiente"
+            "viewMap": "https://maps.app.goo.gl/sTTBTNugPhoWsw5w7"
         },
         "narino-tumaco-2": {
             "name": "ALMACEN SURTIREPUESTOS",
@@ -1382,8 +1193,8 @@
             "lat": "7.8896805",
             "lng": "-72.5119937",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 5:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "phone": [
                 "5940154"
@@ -1420,8 +1231,8 @@
             "lat": "0.4250021",
             "lng": "-76.9085699",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:30 p.m a 6:00 p.m",
-                "Sab de 9:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 1:30 PM A 6:00PM",
+                "SABADOS 9:00AM A 12:00 M"
             ],
             "cell": [
                 "3187669221"
@@ -1432,13 +1243,14 @@
             "viewMap": "https://www.google.com/maps/dir//Cl.+7+%237-65,+La+Hormiga,+Valle+Del+Guamuez,+Putumayo/@0.4250021,-76.9085699,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x8e284344a5e52f35:0xe31cf5b02e2afb8b!2m2!1d-76.9059896!2d0.4250021?entry=ttu"
         },
         "putumayo-puerto-asis": {
-            "name": "SOLUCIONES ELECTRONICAS YGM",
+            "name": "SOLUCIONES YGM",
             "address": "CRA 23 #10-38 Barrio San Nicolas",
-            "email": "Refrigeracionesz@hotmail.com",
+            "email": "tecnoserviciosdigitales@hotmail.com",
             "lat": "0.4961043",
             "lng": "-76.5034661",
             "schedule": [
-                "LUNES A VIERNES 8:00 A.M. 12:00M  2:00 PM A 5:00 P.M."
+                "LUNES A VIERNES 8:00 A.M. 12:00M 2:00 PM A 5:30 P.M",
+                "SABADO 8:00 A.M. 12:00M"
             ],
             "cell": [
                 "3115404906"
@@ -1450,8 +1262,8 @@
         },
         "quindio-armenia": {
             "name": "QUINDIO DIGITAL",
-            "address": "Cl 23 No 13 - 15, Lc 1 Centro",
-            "email": "quindiodigital@hotmail.com",
+            "address": "CLL. 23 # 13 - 15 LOCAL 1 (CENTRO)",
+            "email": "edisonbarrero78@gmail.com",
             "lat": "4.5311863",
             "lng": "-75.6763572",
             "schedule": [
@@ -1466,32 +1278,15 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+23+%2313-15,+Armenia,+Quind%C3%ADo/@4.5311863,-75.6763572,17z/data=!4m17!1m7!3m6!1s0x8e38f5ae1da70919:0x7a7c0b4cf83ecd2c!2sCl.+23+%2313-15,+Armenia,+Quind%C3%ADo!3b1!8m2!3d4.5311863!4d-75.6741685!4m8!1m0!1m5!1m1!1s0x8e38f5ae1da70919:0x7a7c0b4cf83ecd2c!2m2!1d-75.6741685!2d4.5311863!3e3"
         },
-        "risaralda-santa-rosa-de-cabal": {
-            "name": "ELECTROSERVICIOS DEL EJE S.A.S",
-            "address": "Carrera 24 #25-14 barrio la hermosa Santa Rosa de Cabal Risaralda",
-            "email": "electroservicios.eje@hotmail.com",
-            "lat": "4.8743839",
-            "lng": "-75.6301366",
-            "schedule": [
-                "Lun a Sab de 8:00 a.m a 5:00 p.m"
-            ],
-            "cell": [
-                "3117061909"
-            ],
-            "whatsapp": [
-                "3117061909"
-            ],
-            "viewMap": "https://maps.app.goo.gl/SQa9zpjgnw4wEPRj7"
-        },
         "risaralda-pereira-01": {
             "name": "SERVILUX",
-            "address": "Cl 21 No 10 - 22",
+            "address": "CLL. 21 # 10 - 22 CENTRO",
             "email": "servi-luxpereira@hotmail.com",
             "lat": "4.8121925",
             "lng": "-75.6985036",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 P.M. Y 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3192741647"
@@ -1501,32 +1296,9 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+21+%2310-22,+Pereira,+Risaralda/@4.8121925,-75.6985036,17z/data=!4m17!1m7!3m6!1s0x8e3887460b0048bf:0x2c62b39b299e607a!2sCl.+21+%2310-22,+Pereira,+Risaralda!3b1!8m2!3d4.8121925!4d-75.6963149!4m8!1m0!1m5!1m1!1s0x8e3887460b0048bf:0x2c62b39b299e607a!2m2!1d-75.6963149!2d4.8121925!3e3"
         },
-        "risaralda-pereira-02": {
-            "name": "ENLACE DIGITAL GLOBAL",
-            "address": "Cr 8 No 33 - 33",
-            "email": "enlacedigitalglobal@gmail.com",
-            "lat": "4.815127",
-            "lng": "-75.7085064",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
-            ],
-            "phone": [
-                "3489748",
-                "3489747",
-                "3489746"
-            ],
-            "cell": [
-                "3168642936"
-            ],
-            "whatsapp": [
-                "3168642936"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Cra.+8+%2333-33,+Pereira,+Risaralda/@4.815127,-75.7085064,17z/data=!4m17!1m7!3m6!1s0x8e388750e7b3d54d:0xd13174e42ff8fe2e!2sCra.+8+%2333-33,+Pereira,+Risaralda!3b1!8m2!3d4.815127!4d-75.7063177!4m8!1m0!1m5!1m1!1s0x8e388750e7b3d54d:0xd13174e42ff8fe2e!2m2!1d-75.7063177!2d4.815127!3e3"
-        },
         "risaralda-pereira-03": {
             "name": "SOLUCIONES ELECTRONICAS INTEGRALES D.F.B",
-            "address": "MANZANA 15 CASA 2 ALTOS DE LLANO GRANDE",
+            "address": "MZ. 15 CASA 2 ALTOS DE LLANO GRANDE / PARQUE INDUSTRIAL",
             "email": "difebla@yahoo.com",
             "lat": "4.8256256",
             "lng": "-75.7383191",
@@ -1540,20 +1312,6 @@
                 "3105047597"
             ],
             "viewMap": "https://www.google.com/maps/place/Mirador+de+Llano+Grande/@4.8256256,-75.7383191,18.97z/data=!4m22!1m16!4m15!1m6!1m2!1s0x8e387f6e99ee8c6b:0xf7295f97f24878ca!2sMirador+de+Llano+Grande!2m2!1d-75.7370186!2d4.8258777!1m6!1m2!1s0x8e387e0b9e104669:0xbb13a125e8c6a93c!2sMirador+de+Llano+Grande,+Mirador+de+Llano+Grande,+Pereira,+Risaralda!2m2!1d-75.7377847!2d4.8256475!3e3!3m4!1s0x8e387e0b9e104669:0xbb13a125e8c6a93c!8m2!3d4.8256475!4d-75.7377847"
-        },
-        "san-andres": {
-            "name": "HOME AND INDUSTRY CENTER",
-            "address": "AV. SAN LUIS CR 4 # 15 - 155",
-            "email": "homeandindustrycenter@outlook.es",
-            "schedule": [
-                "Lun a Vie de 9:00 a.m a 12:30 m y de 3:00 p.m a 6:30 p.m"
-            ],
-            "cell": [
-                "3163096973"
-            ],
-            "whatsapp": [
-                "3163096973"
-            ]
         },
         "santander-barbosa": {
             "name": "MONCADA PRODUCCIONES D.P",
@@ -1572,30 +1330,10 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+7+%237-28,+Barbosa,+Santander/@5.9288753,-73.6198965,17z/data=!4m17!1m7!3m6!1s0x8e41e5b75daf7b35:0x8ab6190410e2cbc6!2sCl.+7+%237-28,+Barbosa,+Santander!3b1!8m2!3d5.9288753!4d-73.6177078!4m8!1m0!1m5!1m1!1s0x8e41e5b75daf7b35:0x8ab6190410e2cbc6!2m2!1d-73.6177078!2d5.9288753!3e3"
         },
-        "santander-barrancabermeja-01": {
-            "name": "SMART CENTRO DE SOLUCIONES ELECTRONICAS",
-            "address": "Cl 52 No 27 - 105",
-            "email": "mebarranca@gmail.com",
-            "lat": "7.061758",
-            "lng": "-73.8543852",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
-            ],
-            "cell": [
-                "3005704067",
-                "3227259896",
-                "3187758303"
-            ],
-            "whatsapp": [
-                "3005704067"
-            ],
-            "viewMap": "https://www.google.com/maps/place/Cl.+52+%2327-105,+Barrancabermeja,+Santander/@7.061758,-73.8543852,17z/data=!3m1!4b1!4m5!3m4!1s0x8e42eca88c1f50f7:0xd19581542b2a7d86!8m2!3d7.0617527!4d-73.8521965?hl=es"
-        },
         "santander-bucaramanga-01": {
             "name": "ÚNICOS",
-            "address": "CARRERA 26 N 45-28",
-            "email": "unicosbucaramanga@gmail.com",
+            "address": "CARRERA 26 N 45-28 SOTOMAYOR",
+            "email": "ROUSSPARDO2019@GMAIL.COM",
             "lat": "7.1183524",
             "lng": "-73.1178882",
             "schedule": [
@@ -1603,19 +1341,17 @@
                 "Sab de 8:30 a.m a 12:30 p.m"
             ],
             "cell": [
-                "3005703312",
-                "3104806875",
-                "3167546570"
+                "3005703312"
             ],
             "whatsapp": [
-                "3005703312"
+                "3167546570"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+27+%2341-28,+Bucaramanga,+Santander/@7.1183524,-73.1178882,17z/data=!4m17!1m7!3m6!1s0x8e683fdf1feada49:0x13abb2a737cc4857!2sCra.+27+%2341-28,+Bucaramanga,+Santander!3b1!8m2!3d7.1183524!4d-73.1156995!4m8!1m0!1m5!1m1!1s0x8e683fdf1feada49:0x13abb2a737cc4857!2m2!1d-73.1156995!2d7.1183524!3e3"
         },
         "santander-bucaramanga-02": {
             "name": "MANTENIMIENTO ELECTRONICO S.A.S.",
-            "address": "Cr 27 No 41 - 28",
-            "email": "megarantias@gmail.com",
+            "address": "CRA. 27 # 41-28 (BARRIO SOTOMAYOR)",
+            "email": "mebucaramanga@gmail.com",
             "lat": "7.1183524",
             "lng": "-73.1178882",
             "schedule": [
@@ -1623,42 +1359,36 @@
                 "Sab de 9:00 a.m a 1:00 p.m"
             ],
             "cell": [
-                "3185712357"
+                "3003496561"
             ],
             "whatsapp": [
-                "3185712357"
+                "3003496561"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+27+%2341-28,+Bucaramanga,+Santander/@7.1183524,-73.1178882,17z/data=!4m17!1m7!3m6!1s0x8e683fdf1feada49:0x13abb2a737cc4857!2sCra.+27+%2341-28,+Bucaramanga,+Santander!3b1!8m2!3d7.1183524!4d-73.1156995!4m8!1m0!1m5!1m1!1s0x8e683fdf1feada49:0x13abb2a737cc4857!2m2!1d-73.1156995!2d7.1183524!3e3"
         },
         "santander-bucaramanga-03": {
             "name": "PRODUCTOS ORING",
-            "address": "Cr 22 No 28 - 32",
+            "address": "CRA. 22 # 28 - 32 BARRIO ALARCON",
             "email": "servigarantiasoring@gmail.com",
             "lat": "7.1253161",
             "lng": "-73.1250348",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:00 p.m a 5:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y DE 1:00 P.M. A 5:00 P.M",
+                "SÁBADO DE 8:00 A.M. A 12:00 PM"
             ],
             "phone": [
                 "6837409"
-            ],
-            "cell": [
-                "3157823369"
-            ],
-            "whatsapp": [
-                "3157823369"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+22+%2328-32,+Bucaramanga,+Santander/@7.1253161,-73.1250348,17z/data=!4m17!1m7!3m6!1s0x8e6815634bf0e369:0x4233452fd5f84c1e!2sCra.+22+%2328-32,+Bucaramanga,+Santander!3b1!8m2!3d7.1253161!4d-73.1228461!4m8!1m0!1m5!1m1!1s0x8e6815634bf0e369:0x4233452fd5f84c1e!2m2!1d-73.1228461!2d7.1253161!3e3"
         },
         "santander-sabana-torres-1": {
             "name": "BUENAS PRACTICAS SAS",
-            "address": "Cl 16 # 15-69 BARRIO ARGELIA",
+            "address": "CRA. 16 N 15-69 BARRIO ARGELIA",
             "email": "sasbuenaspracticas@gmail.com",
             "lat": "7.3927525",
             "lng": "-73.4972801",
             "schedule": [
-                "Lun a Vie de 7:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m"
+                "LUNES A VIERNES 7:00 A.M. A 12:00 P.M. Y 2:00 PM A 6:00PM"
             ],
             "cell": [
                 "3102872087"
@@ -1670,7 +1400,7 @@
         },
         "santander-sangil": {
             "name": "IMED INGENIEROS DE MANTENIMIENTO ELECTRÓNICO DIGITAL",
-            "address": "Cr 20 No 19 - 04",
+            "address": "CARRERA 20 # 19 - 04 VILLAS DE ALCALA, CASA ESQUINERA, SE DEBE TOCAR POR EL PORTON DE LA CALLE.",
             "email": "claudioromero1923@hotmail.com",
             "lat": "6.5504174",
             "lng": "-73.1406663",
@@ -1679,11 +1409,10 @@
                 "Sab de 9:00 a.m a 12:00 m"
             ],
             "cell": [
-                "3118579107",
-                "3153707524"
+                "3118579107"
             ],
             "whatsapp": [
-                "3118579107"
+                "3153707524"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+20,+San+Gil,+Santander/@6.5504174,-73.1406663,17z/data=!4m17!1m7!3m6!1s0x8e69c6d6ef146fdb:0xde82dedf3505be9e!2sCra.+20,+San+Gil,+Santander!3b1!8m2!3d6.5504174!4d-73.1384776!4m8!1m0!1m5!1m1!1s0x8e69c6d6ef146fdb:0xde82dedf3505be9e!2m2!1d-73.1384776!2d6.5504174!3e3"
         },
@@ -1694,11 +1423,10 @@
             "lat": "9.2975483",
             "lng": "-75.395583",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 5:00 p.m"
+                "LUNES A VIERNES 8:00 AM - 5:00 PM"
             ],
             "cell": [
-                "3116911400",
-                "3135736896"
+                "3116911400"
             ],
             "whatsapp": [
                 "3116911400"
@@ -1708,21 +1436,17 @@
         "sucre-sincelejo-02": {
             "name": "ELECTRÓNICA UNIVERSAL VITOLA",
             "address": "Cr 16 No 27A - 14, Barrio Santa Fe",
-            "email": "elect_universal@hotmail.com",
+            "email": "mile.vitola.24@gmail.com",
             "lat": "9.2964147",
             "lng": "-75.3994684",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y 2:00 p.m a 5:30 p.m"
-            ],
-            "phone": [
-                "2760242"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 5:00 P.M"
             ],
             "cell": [
-                "3023108383",
-                "3043665369"
+                "3023108383"
             ],
             "whatsapp": [
-                "3023108383"
+                "3043665369"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+16+%2327a-14,+Sincelejo,+Sucre/@9.2964147,-75.3994684,17z/data=!4m17!1m7!3m6!1s0x8e59144fd66b2f6f:0x4d36a1fd0d5851a2!2sCra.+16+%2327a-14,+Sincelejo,+Sucre!3b1!8m2!3d9.2964147!4d-75.3972797!4m8!1m0!1m5!1m1!1s0x8e59144fd66b2f6f:0x4d36a1fd0d5851a2!2m2!1d-75.3972797!2d9.2964147!3e3"
         },
@@ -1745,28 +1469,25 @@
         },
         "tolima-ibague-2": {
             "name": "SIE SERVICE",
-            "address": "carrera 1 # 70 - 60",
+            "address": "CARRERA 1 N. 70 60 BARRIO EL TUNAL IBAGUE",
             "email": "cobros@sieservice.com",
             "lat": "4.433562",
             "lng": "-75.197119",
             "schedule": [
-                "Lun a Vie de 9:00 a.m a 12:00 m y de 3:00 p.m a 6:00 p.m"
+                "LUNES A VIERNES 9:00 A.M. A 12:00 P.M. Y 3:00 PM A 6:00PM"
             ],
             "cell": [
-                "3007782956",
-                "3195037400",
-                "3152889940",
-                "3184320115"
+                "3195037400"
             ],
             "whatsapp": [
-                "3195037400"
+                "3007782956"
             ],
             "viewMap": "https://maps.app.goo.gl/JVVkaqVXa8xJ9Rwx7"
         },
         "valle-cauca-buenaventura": {
             "name": "SERVICIO ELECTRÓNICO",
             "address": "Dg 4 No 5 - 96, P1 Calle El Embudo",
-            "email": "luisedilsonvelez@gmail.com",
+            "email": "velezluis.00@hotmail.com",
             "lat": "3.8890173",
             "lng": "-77.0779171",
             "schedule": [
@@ -1782,78 +1503,25 @@
             "viewMap": "https://www.google.com/maps/dir//Cra.+4+%235-07,+Buenaventura,+Valle+del+Cauca/@3.8890173,-77.0779171,17z/data=!4m17!1m7!3m6!1s0x8e37238a4f87b9cf:0x4eb5306511c424c!2sCra.+4+%235-07,+Buenaventura,+Valle+del+Cauca!3b1!8m2!3d3.8890173!4d-77.0757284!4m8!1m0!1m5!1m1!1s0x8e37238a4f87b9cf:0x4eb5306511c424c!2m2!1d-77.0757284!2d3.8890173!3e3"
         },
         "valle-cauca-cali-01": {
-            "name": "SERTEK SERVICIO TÉCNICO CALIFICADO S.A.S.",
-            "address": "Carrera 56 #13F 19, barrio Primero de Mayo",
+            "name": "SERVICON HN S.A.S.",
+            "address": "CARRERA 56 #13E 23, BARRIO PRIMERO DE MAYO",
             "email": "serviconcorreo@gmail.com",
-            "lat": "pendiente",
-            "lng": "pendiente",
+            "lat": "3.4044226",
+            "lng": "-76.5352938",
             "schedule": [
                 "Lunes a viernes de 8:00 a. m. a 5:00 p. m., jornada continua Sábados de 8:00 a. m. a 2:00 p. m."
             ],
             "cell": [
-                "3184637081"
+                "3137745972"
             ],
             "whatsapp": [
-                "3173771259"
+                "3137745972"
             ],
-            "viewMap": "pendiente"
-        },
-        "valle-cauca-cali-02": {
-            "name": "CENTRAL DE LICUADORAS SEDE SUR",
-            "address": "Av Rooselvet No 29 - 30",
-            "email": "sedesur@centraldelicuadoras.com",
-            "lat": "3.4314859",
-            "lng": "-76.541281",
-            "schedule": [
-                "Lun a Sab de 8:00 a.m a 6:00 p.m"
-            ],
-            "phone": [
-                "5565967",
-                "5140879"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Av.+Roosevelt+%2329-30,+Cali,+Valle+del+Cauca/@3.4314859,-76.541281,17z/data=!4m17!1m7!3m6!1s0x8e30a69af5fc6b35:0xa210a0481b9e9dce!2sAv.+Roosevelt+%2329-30,+Cali,+Valle+del+Cauca!3b1!8m2!3d3.4314859!4d-76.5390923!4m8!1m0!1m5!1m1!1s0x8e30a69af5fc6b35:0xa210a0481b9e9dce!2m2!1d-76.5390923!2d3.4314859!3e3"
-        },
-        "valle-cauca-cali-03": {
-            "name": "CENTRAL DE LICUADORAS SEDE NORTE ",
-            "address": "Av 6 No 47AN-06",
-            "email": "sedenorte@centraldelicuadoras.com",
-            "lat": "3.48594",
-            "lng": "-76.5283172",
-            "schedule": [
-                "Lun a Sab de 8:00 a.m a 6:00 p.m"
-            ],
-            "phone": [
-                "3087608"
-            ],
-            "cell": [
-                "3182963920"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Av.+6+Nte.+%2347an75,+Cali,+Valle+del+Cauca/@3.48594,-76.5283172,17z/data=!4m17!1m7!3m6!1s0x8e30a8a1d0ca8b75:0x3111ddc0f6448805!2sAv.+6+Nte.+%2347an75,+Cali,+Valle+del+Cauca!3b1!8m2!3d3.48594!4d-76.5261285!4m8!1m0!1m5!1m1!1s0x8e30a8a1d0ca8b75:0x3111ddc0f6448805!2m2!1d-76.5261285!2d3.48594!3e3"
-        },
-        "valle-cauca-cali-04": {
-            "name": "S.E.C SMART ELECTRONICS CENTER",
-            "address": "Calle 25 No. 20-42, barrio Belalcázar o Aranjuez, Cali.",
-            "email": "smartelectronicscenter@gmail.com",
-            "lat": "3.436891",
-            "lng": "-76.5244319",
-            "schedule": [
-                "Lun a Vie de 8:30 a.m a 12:00 m y de 2:00 p.m a 5:00 p.m",
-                "Sab de 8:30 a.m a 12:00 m"
-            ],
-            "phone": [
-                "6023986319"
-            ],
-            "cell": [
-                "3107240817"
-            ],
-            "whatsapp": [
-                "3107240817"
-            ],
-            "viewMap": "https://maps.app.goo.gl/BSVZrW7RvuyCF1AT8"
+            "viewMap": "https://maps.app.goo.gl/YMEimfT8EcJj6xxy7"
         },
         "valle-cauca-cali-05": {
             "name": "ALMACEN Y TALLER MULTIHOGAR",
-            "address": "CRA 46 # 44-26",
+            "address": "CRA 46 # 44-26 BARRIO MARIANO RAMOS",
             "email": "danny01101989@gmail.com",
             "lat": "3.4045372",
             "lng": "-76.5156853",
@@ -1861,23 +1529,22 @@
                 "Lun a Sab de 8:30 a.m a 4:30 p.m"
             ],
             "cell": [
-                "3185956399",
-                "3028284229"
+                "3185956399"
             ],
             "whatsapp": [
-                "3185956399"
+                "3028284229"
             ],
             "viewMap": "https://maps.app.goo.gl/DRAYhXYmyENLF9oK6"
         },
         "valle-cauca-cali-06": {
-            "name": "CENTRO TÉCNICO ESPECIALIZADO S.A.S.",
+            "name": "CENTRO TECNICO ESPECIALIZADO",
             "address": "Cr 10 No 6 - 88",
-            "email": "servicioalcliente.cte@gmail.com",
+            "email": "ctespecializado@hotmail.com",
             "lat": "3.4464873",
             "lng": "-76.5371282",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 1:00 p.m a 5:30 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A VIERNES DE 8:00 A.M. A 12:00P.M Y 1:00PM A 5:30 P.M. Y",
+                "SÁBADO DE 8:00 A.M. A 1:00 P.M"
             ],
             "phone": [
                 "6028803467"
@@ -1891,35 +1558,27 @@
             "viewMap": "https://www.google.com/maps/dir//Cra.+10+%236-88,+Cali,+Valle+del+Cauca/@3.4464873,-76.5371282,17z/data=!4m17!1m7!3m6!1s0x8e30a663048408a9:0xb00c5ef7838a019d!2sCra.+10+%236-88,+Cali,+Valle+del+Cauca!3b1!8m2!3d3.4464873!4d-76.5349395!4m8!1m0!1m5!1m1!1s0x8e30a663048408a9:0xb00c5ef7838a019d!2m2!1d-76.5349395!2d3.4464873!3e3"
         },
         "valle-cauca-cali-07": {
-            "name": "CENTRAL DE LICUADORAS SEDE CENTRO ",
+            "name": "CENTRAL DE LICUADORAS CALI S.A.S",
             "address": "Cr 10 No 8 - 24",
             "email": "sedecentro@centraldelicuadoras.com",
             "lat": "3.4468259",
             "lng": "-76.5361168",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 5:00 p.m"
-            ],
-            "phone": [
-                "6028963924"
-            ],
-            "cell": [
-                "3233664923"
-            ],
-            "whatsapp": [
-                "3233664923"
+                "LUNES A",
+                "SÁBADO 8:00 A.M. A 6:00 P.M",
+                "SABADOS 8:00 A.M A 5:00 P.M"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cra.+10+%238-24,+Cali,+Valle+del+Cauca/@3.4468259,-76.5361168,17z/data=!4m17!1m7!3m6!1s0x8e30a663a5957c6f:0x927b3552e8a43779!2sCra.+10+%238-24,+Cali,+Valle+del+Cauca!3b1!8m2!3d3.4468259!4d-76.5339281!4m8!1m0!1m5!1m1!1s0x8e30a663a5957c6f:0x927b3552e8a43779!2m2!1d-76.5339281!2d3.4468259!3e3"
         },
         "valle-cauca-cartago-01": {
             "name": "TELEVIDEO",
             "address": "Cl 15 No 7 - 22, Barrio La Libertad",
-            "email": "televideo.monti@gmail.com",
+            "email": "montillaval@gmail.com",
             "lat": "4.7469067",
             "lng": "-75.9194646",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 12:00 m"
+                "LUNES A VIERNES 8:00 A.M. A 12:00 M. Y DE 2:00 P.M. A 6:00 P.M",
+                "SÁBADO 8:00 A.M. A 12:00 P.M"
             ],
             "cell": [
                 "3122678087"
@@ -1929,24 +1588,6 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+15+%237-22,+Cartago,+Valle+del+Cauca/@4.7469067,-75.9194646,17z/data=!4m17!1m7!3m6!1s0x8e386fe201e3a615:0xc18e382a54e1c24e!2sCl.+15+%237-22,+Cartago,+Valle+del+Cauca!3b1!8m2!3d4.7469067!4d-75.9172759!4m8!1m0!1m5!1m1!1s0x8e386fe201e3a615:0xc18e382a54e1c24e!2m2!1d-75.9172759!2d4.7469067!3e3"
         },
-        "valle-cauca-florida-01": {
-            "name": "GEOELECTRÓNICA FLORIDA",
-            "address": "Cl 11 No. 11 - 01, Barrio San Antonio",
-            "email": "geoelectronicaflorida@gmail.com",
-            "lat": "3.3249534",
-            "lng": "-76.2341011",
-            "schedule": [
-                "Lun a Sab de 8:00 a.m a 12:30 m y de 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 3:00 p.m"
-            ],
-            "phone": [
-                "2641541"
-            ],
-            "cell": [
-                "3128297292"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Cl.+11,+Florida,+Valle+del+Cauca/@3.3249534,-76.2341011,17z/data=!4m17!1m7!3m6!1s0x8e3a12d3752b7319:0x7d8b61b840b204!2sCl.+11,+Florida,+Valle+del+Cauca!3b1!8m2!3d3.3249534!4d-76.2319124!4m8!1m0!1m5!1m1!1s0x8e3a12d3752b7319:0x7d8b61b840b204!2m2!1d-76.2319124!2d3.3249534!3e3"
-        },
         "valle-cauca-florida-02": {
             "name": "TECNIFRIO FLORIDA",
             "address": "Cl 8 No. 14 - 63",
@@ -1954,55 +1595,16 @@
             "lat": "3.3221995",
             "lng": "-76.2350351",
             "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y 2:00 p.m a 6:00 p.m",
-                "Sab de 8:00 a.m a 1:00 p.m"
+                "LUNES A",
+                "SABADO 8:00 A.M. A 12:00 M. Y 2:00 P.M. A 6:00 P.M..SABADOS 8:00 A.M. A 1:00 P.M"
             ],
             "cell": [
-                "3012167542",
-                "3113040430"
+                "3012167542"
             ],
             "whatsapp": [
                 "3012167542"
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+8+%23%2314-63,+Florida,+Valle+del+Cauca/@3.3221995,-76.2350351,17z/data=!4m17!1m7!3m6!1s0x8e3a12d32572106f:0xb969f0798e941fb1!2sCl.+8+%23%2314-63,+Florida,+Valle+del+Cauca!3b1!8m2!3d3.3221995!4d-76.2328464!4m8!1m0!1m5!1m1!1s0x8e3a12d32572106f:0xb969f0798e941fb1!2m2!1d-76.2328464!2d3.3221995!3e3"
-        },
-        "valle-cauca-jamundi": {
-            "name": "SERVICE POINT",
-            "address": "CRA 14 # 18 05 Local esquinero, Barrio La pradera",
-            "email": "servicepointjj@gmail.com",
-            "lat": "3.2685797",
-            "lng": "-76.5414109",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:00 p.m a 5:30 p.m",
-                "Sab de 8:00 a.m a 12:00 p.m"
-            ],
-            "cell": [
-                "3157022997",
-                "3054275483"
-            ],
-            "whatsapp": [
-                "3157022997"
-            ],
-            "viewMap": "https://maps.app.goo.gl/LrxsyyqDPXk5D4zi8"
-        },
-        "valle-cauca-roldanillo": {
-            "name": "SERVIELECTRÓNICA DEL NORTE",
-            "address": "Cl 7 # 2 Norte 3, Esquina",
-            "email": "servielectronicadelnorte@hotmail.com",
-            "lat": "4.4141378",
-            "lng": "-76.1609278",
-            "schedule": [
-                "Lun a Vie de 8:00 a.m a 12:00 m y de 2:30 p.m a 6:00 p.m",
-                "Sab de 9:00 a.m a 1:00 p.m"
-            ],
-            "cell": [
-                "3162542324",
-                "3127583434"
-            ],
-            "whatsapp": [
-                "3162542324"
-            ],
-            "viewMap": "https://www.google.com/maps/dir//Roldanillo,+Valle+del+Cauca/@4.4141378,-76.1609278,15z/data=!4m17!1m7!3m6!1s0x8e383714cff81901:0xdbf713a1f87e02ee!2sRoldanillo,+Valle+del+Cauca!3b1!8m2!3d4.4154736!4d-76.1513942!4m8!1m0!1m5!1m1!1s0x8e383714cff81901:0xdbf713a1f87e02ee!2m2!1d-76.1513942!2d4.4154736!3e3"
         },
         "valle-cauca-tulua": {
             "name": "LICUADORAS Y PLANCHAS ELECTRONIC",
@@ -2022,29 +1624,12 @@
             ],
             "viewMap": "https://www.google.com/maps/dir//Cl.+30+%2321-60,+Tulu%C3%A1,+Valle+del+Cauca/@4.0822701,-76.2032486,17z/data=!4m17!1m7!3m6!1s0x8e39c5c7fa68a727:0x96f17dc8ca12218d!2sCl.+30+%2321-60,+Tulu%C3%A1,+Valle+del+Cauca!3b1!8m2!3d4.0822701!4d-76.2010599!4m8!1m0!1m5!1m1!1s0x8e39c5c7fa68a727:0x96f17dc8ca12218d!2m2!1d-76.2010599!2d4.0822701!3e3"
         },
-        "vichada-puerto-carreno": {
-            "name": "ELECTRO REFRIGERACIÓN VICHADA",
-            "address": "Cra 7 # 15-143 Barrio el Recreo",
-            "email": "pinedadumareduardo@gmail.com",
-            "lat": "6.1836098",
-            "lng": "-67.4826998",
-            "schedule": [
-                "Lun a Sab de 7:00 a.m a 6:00 p.m"
-            ],
-            "cell": [
-                "3504825860"
-            ],
-            "whatsapp": [
-                "3504825860"
-            ],
-            "viewMap": "https://maps.app.goo.gl/tjwr7feCsHM5VsVk9"
-        },
         "bogotadc-bogotadc-01": {
             "name": "AS ELECTRON BOGOTÁ SEDE SUR",
             "address": "Cra 11B # 11-21 sur",
             "email": "recepcionuno@outlook.com",
-            "lat": "pendiente",
-            "lng": "pendiente",
+            "lat": "4.5832524",
+            "lng": "-74.0953099",
             "schedule": [
                 "LUNES A VIERNES 8:00 A.M. 12:00M  1:00 PM A 5:00 P.M. SABADO  9:00 A.M. 12:30M"
             ],
@@ -2052,16 +1637,16 @@
                 "3102170750"
             ],
             "whatsapp": [
-                "3206517895"
+                "3102170750"
             ],
-            "viewMap": "pendiente"
+            "viewMap": "https://maps.app.goo.gl/WQWvhGiQ8yShQKyK6"
         },
         "narino-ipiales-01": {
             "name": "FRIO – LINE",
             "address": "Calle 6 N 3-97 - Barrio Gólgota – bajando hacia terminal de transporte",
-            "email": "frio.line@hotmail.com",
-            "lat": "pendiente",
-            "lng": "pendiente",
+            "email": "frio.line@yahoo.es; frio.line@hotmail.com",
+            "lat": "0.825262",
+            "lng": "-77.6349739",
             "schedule": [
                 "LUNES A VIERNES  8:00 A.M. A 12:00 M.  Y 2:30 P.M. A  6:00 P.M.  SÁBADO  9:00 A.M. A 1:00 PM."
             ],
@@ -2069,9 +1654,347 @@
                 "3162836011"
             ],
             "whatsapp": [
-                "3177575529"
+                "3162836011"
             ],
-            "viewMap": "pendiente"
+            "viewMap": "https://maps.app.goo.gl/8X96tDA8nuqsfxtV8"
+        },
+        "antioquia-apartado-03": {
+            "name": "JB REPARACIÓN Y ELECTRODOMÉSTICOS",
+            "address": "CALLE 99 #98-27, BARRIO FUNDADORES",
+            "email": "tgonzalez102502@gmail.com; maks-66@hotmail.com",
+            "lat": "7.8822848",
+            "lng": "-76.6335823",
+            "schedule": [
+                "LUNES A VIERNES: 8:30 A. M. A 6:00 P. M",
+                "SÁBADOS: 9:00 A. M. A 4:00 P. M"
+            ],
+            "cell": [
+                "3018857521"
+            ],
+            "whatsapp": [
+                "3018857521"
+            ],
+            "viewMap": "https://maps.app.goo.gl/NbCAgSVVLfEMQaSQ9"
+        },
+        "antioquia-apartado-04": {
+            "name": "SERVICIO Y MANTENIMIENTO GILBRALTAR PIERRE S.A.S",
+            "address": "Diagonal 104C, Manzana T, Bloque 3, Casa 101, Barrio Serranía (detrás del Megacolegio, 1.ª cuadra a la derecha) Solo servicio a domicilio (sin punto físico)",
+            "email": "savt1387@hotmail.com",
+            "lat": "7.8961398",
+            "lng": "-76.6383737",
+            "schedule": [
+                "Lunes a viernes de 8:00 a. m. a 6:00 p. m.",
+                "Sábados de 8:00 a. m. a 5:00 p. m."
+            ],
+            "cell": [
+                "3126153330"
+            ],
+            "whatsapp": [
+                "3126153330"
+            ],
+            "viewMap": "https://maps.app.goo.gl/H8riNVLZx78UM5658"
+        },
+        "antioquia-caucasia-03": {
+            "name": "CENTRO DE SERVICIOS FRÍO GOMEZ.COM S.A.S ZOMAC",
+            "address": "Atención unicamene a domicilio",
+            "email": "centrodeserviciosfriogomez@gmail.com",
+            "schedule": [
+                "Lunes a Viernes de 8:00 a.m. – 12 M y de 2 p.m. a 5 p.m."
+            ],
+            "cell": [
+                "3336494820"
+            ],
+            "whatsapp": [
+                "3336494820"
+            ]
+        },
+        "antioquia-medellin-08": {
+            "name": "ELECTRICOS ATENAS",
+            "address": "CALLE 50#52-53 - BARRIO LA CANDELARIA",
+            "email": "electricosatenas17@gmail.com",
+            "lat": "6.2511002",
+            "lng": "-75.5722988",
+            "schedule": [
+                "LUNES A VIERNES 8:00 A.M. A 6:30 P.M.",
+                "SABADOS DE 8 A.M. A 5:00 P.M."
+            ],
+            "cell": [
+                "3205139612"
+            ],
+            "whatsapp": [
+                "3205139612"
+            ],
+            "viewMap": "https://maps.app.goo.gl/DoGq4ERuF7cu4zSg6"
+        },
+        "antioquia-medellin-09": {
+            "name": "Induservix Solution S.A.S",
+            "address": "Calle 33 # 65 C 29",
+            "email": "alejandro.lizcano@induservix.com",
+            "lat": "6.2392176",
+            "lng": "-75.5878428",
+            "schedule": [
+                "LUNES A VIERNES 8:00 A.M A 1:00 P.M. Y 2:00 PM A 5:00 PM",
+                "SABADO 8:00 A.M A 12:00 M."
+            ],
+            "cell": [
+                "32357398892"
+            ],
+            "whatsapp": [
+                "32357398892"
+            ],
+            "viewMap": "https://maps.app.goo.gl/yvgK2fut58CHeaxL8"
+        },
+        "arauca-arauca-01": {
+            "name": "JM ELECTRONICA",
+            "address": "Calle 24 #21-23 barrio siete de agosto Arauca-Arauca",
+            "email": "electronicajm0@gmail.com",
+            "lat": "7.0875663",
+            "lng": "-70.7611599",
+            "schedule": [
+                "Lunes a Viernes de 8:00 am a 6:00pm.",
+                "Sábados de 8:30 am a 5:30pm"
+            ],
+            "cell": [
+                "3118679696"
+            ],
+            "whatsapp": [
+                "3118679696"
+            ],
+            "viewMap": "https://maps.app.goo.gl/psi7rSQtdghVtoTE8"
+        },
+        "atlantico-barranquilla-03": {
+            "name": "INTERSYS COMPUTADORES S.A.S",
+            "address": "Carrera 44 #76-71, barrio Porvenir",
+            "email": "Intersys.pc@gmail.com;Marlonava@hotmail.com",
+            "lat": "10.9955223",
+            "lng": "-74.8141812",
+            "schedule": [
+                "Lunes a viernes de 8:00 a.m. – 12:00 m. y de 2 p.m. a 5:30 p.m.",
+                "Sábados: De 8:30 a 12:30 p.m."
+            ],
+            "phone": [
+                "6053424585"
+            ],
+            "cell": [
+                "3015014734"
+            ],
+            "whatsapp": [
+                "3015014734"
+            ],
+            "viewMap": "https://maps.app.goo.gl/7LQUMqMG1LCo9fZj6"
+        },
+        "atlantico-barranquilla-04": {
+            "name": "TECNIFLASH",
+            "address": "Cra 41#69F-62",
+            "email": "operaciones@tecniflash.com",
+            "lat": "10.9881763",
+            "lng": "-74.8085379",
+            "schedule": [
+                "Lunes a Sábados de 8:00 AM a 12:30 PM y de 2:00 PM a 5:00 PM"
+            ],
+            "cell": [
+                "3153505568"
+            ],
+            "whatsapp": [
+                "3158154792"
+            ],
+            "viewMap": "https://maps.app.goo.gl/3WqQ4BYhGnvV7QMU6"
+        },
+        "bogota-13": {
+            "name": "TECHNICAL TV SAS",
+            "address": "CR 8 # 20-51",
+            "email": "Technicalservicetv@outlook.com",
+            "lat": "4.6072407",
+            "lng": "-74.0741895",
+            "schedule": [
+                "Lunes a Viernes de 9:30 am a 5:30pm.",
+                "Sábados de 9:30 am a 5:30pm"
+            ],
+            "cell": [
+                "3054299229"
+            ],
+            "whatsapp": [
+                "3054299229"
+            ],
+            "viewMap": "https://maps.app.goo.gl/wiPrLMv3dvQiHbGY7"
+        },
+        "bolivar-carmen-de-bolivar-01": {
+            "name": "REFRIGERACIÓN J&M S.A.S.",
+            "address": "CLL. 23 #55-38, BRR. Bureche",
+            "email": "refrigeracionjmsas@outlook.com",
+            "lat": "9.7134421",
+            "lng": "-75.1361315",
+            "schedule": [
+                "LUNES A VIERNES DE 8:00 A 12:00 Y DE 2:00 PM A 6:00 PM",
+                "SABADOS 8:00 A.M A 1:00 PM"
+            ],
+            "cell": [
+                "3216830788"
+            ],
+            "whatsapp": [
+                "3216830788"
+            ],
+            "viewMap": "https://maps.app.goo.gl/uBTofUJdRhT2ZrLh6"
+        },
+        "bolivar-cartagena-03": {
+            "name": "OPERACIÓN SISTEMICA SEDE CARTAGENA",
+            "address": "Urbanizacion Contadora 1 Casa 5 Carrera 69 No. 31a-37",
+            "email": "contacto@operacionsistemica.com",
+            "lat": "10.3953072",
+            "lng": "-75.4891579",
+            "schedule": [
+                "LUN-VIE 9AM-12PM / 1PM",
+                "SAB 9AM-1PM"
+            ],
+            "cell": [
+                "3015739461"
+            ],
+            "whatsapp": [
+                "3015739461"
+            ],
+            "viewMap": "https://maps.app.goo.gl/1cpK3PcCBPCTfCUC6"
+        },
+        "boyaca-tunja-02": {
+            "name": "ELECTRO SEGURIDAD",
+            "address": "CR 12 # 17-89",
+            "email": "aelectroseguridad@gmail.com",
+            "lat": "5.5315153",
+            "lng": "-73.3656519",
+            "schedule": [
+                "LUNES A VIERNES DE 8:30 AM A 1:00PM Y DE 2:20PM A 7:00PM.",
+                "SÁBADOS DE 9:00 AM A 1:PM Y DE 2:20PM A 5:PM"
+            ],
+            "cell": [
+                "3232012217"
+            ],
+            "whatsapp": [
+                "3232012217"
+            ],
+            "viewMap": "https://maps.app.goo.gl/mkCjG3xSDzdQoHAp9"
+        },
+        "cundinamarca-girardot-02": {
+            "name": "ELECTRO SERVICE",
+            "address": "Carrera 17C # 10B-11",
+            "email": "germanvigoya@hotmail.com",
+            "lat": "4.2975676",
+            "lng": "-74.816334",
+            "schedule": [
+                "Lunes a Viernes de 3:00 Pm a 6:00pm.",
+                "Sábados de 9:30 am a 12:00 pm"
+            ],
+            "cell": [
+                "3219994827"
+            ],
+            "whatsapp": [
+                "3219994827"
+            ],
+            "viewMap": "https://maps.app.goo.gl/UbD97fpe8gSscsdm7"
+        },
+        "huila-garzon-02": {
+            "name": "TECNIARDILA SAS CENTRO DE SERVICIO TÉCNICO ESPECIALIZADO",
+            "address": "Carrera 13A # 5 - 02 Barrio El Rosario",
+            "email": "servicios.garzon@hotmail.com",
+            "lat": "2.1974394",
+            "lng": "-75.6348429",
+            "schedule": [
+                "lunes a viernes: 7:30 a.m. - 12:00 m. -2:00 p.m. - 6:00 p.m.",
+                "Sábados: 8:00 a.m. 12:00 m."
+            ],
+            "cell": [
+                "3102054050"
+            ],
+            "whatsapp": [
+                "3102054050"
+            ],
+            "viewMap": "https://maps.app.goo.gl/gZC8PiYhZZiaXBxA9"
+        },
+        "narino-pasto-04": {
+            "name": "SET ELECTRONISC MB – Pasto",
+            "address": "Calle 20 No. 10-09, Barrio El Recuerdo",
+            "email": "setelectroniscmbpasto@hotmail.com",
+            "lat": "1.2037754",
+            "lng": "-77.2726879",
+            "schedule": [
+                "Lunes a viernes: 8:00 a. m. – 12:00 m. / 2:00 p. m. – 6:00 p. m.",
+                "Días festivos: 8:00 a. m. – 12:00 m."
+            ],
+            "cell": [
+                "3134444153"
+            ],
+            "whatsapp": [
+                "3134444153"
+            ],
+            "viewMap": "https://maps.app.goo.gl/Jgmroj16czvQ2uo77"
+        },
+        "santander-barrancabermeja-02": {
+            "name": "SERVIELECTRONICA",
+            "address": "calle 52 # 34C-38",
+            "email": "arias-71@hotmail.com",
+            "lat": "7.0633773",
+            "lng": "-73.8465569",
+            "schedule": [
+                "Lunes a Sábados de 8:00 AM a 12:30PM y de 2:00pm a 6:00pm."
+            ],
+            "cell": [
+                "3005181430"
+            ],
+            "whatsapp": [
+                "3142344609"
+            ],
+            "viewMap": "https://maps.app.goo.gl/xy8Xe5oFbe9rfU4i9"
+        },
+        "santander-barrancabermeja-03": {
+            "name": "TECNO FRIO",
+            "address": "Carrera 60 con calle 47 principal barrio 9 de abril",
+            "email": "tecno-friosantander@hotmail.com",
+            "lat": "7.0551547",
+            "lng": "-73.8265763",
+            "schedule": [
+                "Lunes a Sábados de 8:00 AM a 12:00PM y de 2:00pm a 5:00pm y sábados de 8:00 AM a 12:00PM"
+            ],
+            "cell": [
+                "3214516235"
+            ],
+            "whatsapp": [
+                "3214516235"
+            ],
+            "viewMap": "https://maps.app.goo.gl/k841efPYLpsz3z5B7"
+        },
+        "santander-cimitarra-01": {
+            "name": "REFRIELECTRO",
+            "address": "CRA 2 A # 18-37 BR ASEMPROBI",
+            "email": "tallerrefrielectro@yahoo.es",
+            "lat": "6.316489",
+            "lng": "-73.9549023",
+            "schedule": [
+                "LUNES A VIERNES DE 8:00 AM A 12:00 PM Y 2:00 PM A 6:00 PM.",
+                "SÁBADOS DE 8:00AM A 12:00 PM"
+            ],
+            "cell": [
+                "3146910935"
+            ],
+            "whatsapp": [
+                "3126107171"
+            ],
+            "viewMap": "https://maps.app.goo.gl/oPmgGgfEdVczqowy7"
+        },
+        "valle-cauca-cali-08": {
+            "name": "HI-TECH SERVICE CENTER LTDA",
+            "address": "Cl. 22 Norte # 5B - 54",
+            "email": "administracion@hi-tech.com.co",
+            "lat": "3.4638548",
+            "lng": "-76.5480589",
+            "schedule": [
+                "Lunes a viernes: 8:00 a.m. a 12:30 p.m. y 1:00 p.m. a 5:00 p.m.",
+                "sábado 8:00 a.m. y 1:00 p.m"
+            ],
+            "cell": [
+                "3156026638"
+            ],
+            "whatsapp": [
+                "3176759093"
+            ],
+            "viewMap": "https://maps.app.goo.gl/TyTKgcWu5YgWzVpH9"
         }
     },
     "departments": {
@@ -2083,6 +2006,41 @@
                     "name": "Apartadó",
                     "categories": {
                         "audio-video": {
+                            "stores": [
+                                "antioquia-apartado-02",
+                                "antioquia-apartado-03"
+                            ]
+                        },
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "antioquia-apartado-03",
+                                "antioquia-apartado-04"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "antioquia-apartado-03",
+                                "antioquia-apartado-04"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "antioquia-apartado-03",
+                                "antioquia-apartado-04"
+                            ]
+                        },
+                        "refrigeracion": {
+                            "stores": [
+                                "antioquia-apartado-03",
+                                "antioquia-apartado-04"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "antioquia-apartado-04"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
                             "stores": [
                                 "antioquia-apartado-02"
                             ]
@@ -2147,13 +2105,7 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "antioquia-caucasia-01",
-                                "antioquia-caucasia-02"
-                            ]
-                        },
-                        "aires-acondicionados": {
-                            "stores": [
-                                "antioquia-caucasia-02"
+                                "antioquia-caucasia-01"
                             ]
                         },
                         "audio-video": {
@@ -2166,19 +2118,9 @@
                                 "antioquia-caucasia-01"
                             ]
                         },
-                        "dispensadores": {
-                            "stores": [
-                                "antioquia-caucasia-02"
-                            ]
-                        },
                         "ferreteria": {
                             "stores": [
                                 "antioquia-caucasia-01"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "antioquia-caucasia-02"
                             ]
                         },
                         "iluminacion": {
@@ -2186,22 +2128,42 @@
                                 "antioquia-caucasia-01"
                             ]
                         },
-                        "lavadoras": {
-                            "stores": [
-                                "antioquia-caucasia-02"
-                            ]
-                        },
                         "pequenos-electrodomesticos": {
                             "stores": [
                                 "antioquia-caucasia-01"
                             ]
                         },
-                        "refrigeracion": {
+                        "tabletas": {
                             "stores": [
-                                "antioquia-caucasia-02"
+                                "antioquia-caucasia-01"
                             ]
                         },
-                        "tabletas": {
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "antioquia-caucasia-03"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "antioquia-caucasia-03"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "antioquia-caucasia-03"
+                            ]
+                        },
+                        "refrigeracion": {
+                            "stores": [
+                                "antioquia-caucasia-03"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "antioquia-caucasia-03"
+                            ]
+                        },
+                        "smart-home-menores": {
                             "stores": [
                                 "antioquia-caucasia-01"
                             ]
@@ -2214,7 +2176,6 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-06",
                                 "antioquia-medellin-07"
                             ]
@@ -2226,21 +2187,19 @@
                         },
                         "audio-video": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-06",
-                                "antioquia-medellin-07"
+                                "antioquia-medellin-07",
+                                "antioquia-medellin-09"
                             ]
                         },
                         "casa-inteligente": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-06",
                                 "antioquia-medellin-07"
                             ]
                         },
                         "cuidado-personal": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-04",
                                 "antioquia-medellin-06"
                             ]
@@ -2258,27 +2217,28 @@
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "antioquia-medellin-04"
+                                "antioquia-medellin-04",
+                                "antioquia-medellin-09"
                             ]
                         },
                         "iluminacion": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-06",
                                 "antioquia-medellin-07"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
-                                "antioquia-medellin-04"
+                                "antioquia-medellin-04",
+                                "antioquia-medellin-09"
                             ]
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-04",
                                 "antioquia-medellin-06",
-                                "antioquia-medellin-07"
+                                "antioquia-medellin-07",
+                                "antioquia-medellin-08"
                             ]
                         },
                         "refrigeracion": {
@@ -2288,19 +2248,18 @@
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "antioquia-medellin-03",
-                                "antioquia-medellin-06"
+                                "antioquia-medellin-06",
+                                "antioquia-medellin-07"
                             ]
                         },
                         "tabletas": {
                             "stores": [
-                                "antioquia-medellin-03",
                                 "antioquia-medellin-07"
                             ]
                         },
                         "telefonia-celular": {
                             "stores": [
-                                "antioquia-medellin-03"
+                                "antioquia-medellin-07"
                             ]
                         }
                     }
@@ -2368,7 +2327,8 @@
                         "audio-video": {
                             "stores": [
                                 "atlantico-barranquilla-01",
-                                "atlantico-barranquilla-02"
+                                "atlantico-barranquilla-02",
+                                "atlantico-barranquilla-03"
                             ]
                         },
                         "casa-inteligente": {
@@ -2385,7 +2345,6 @@
                         },
                         "dispensadores": {
                             "stores": [
-                                "atlantico-barranquilla-01",
                                 "atlantico-barranquilla-02"
                             ]
                         },
@@ -2396,8 +2355,8 @@
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "atlantico-barranquilla-01",
-                                "atlantico-barranquilla-02"
+                                "atlantico-barranquilla-02",
+                                "atlantico-barranquilla-04"
                             ]
                         },
                         "iluminacion": {
@@ -2407,8 +2366,8 @@
                         },
                         "lavadoras": {
                             "stores": [
-                                "atlantico-barranquilla-01",
-                                "atlantico-barranquilla-02"
+                                "atlantico-barranquilla-02",
+                                "atlantico-barranquilla-04"
                             ]
                         },
                         "pequenos-electrodomesticos": {
@@ -2424,7 +2383,8 @@
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "atlantico-barranquilla-02"
+                                "atlantico-barranquilla-02",
+                                "atlantico-barranquilla-01"
                             ]
                         },
                         "tabletas": {
@@ -2450,11 +2410,6 @@
                             ]
                         },
                         "casa-inteligente": {
-                            "stores": [
-                                "atlantico-soledad-01"
-                            ]
-                        },
-                        "ferreteria": {
                             "stores": [
                                 "atlantico-soledad-01"
                             ]
@@ -2492,7 +2447,9 @@
                     "categories": {
                         "aires-acondicionados": {
                             "stores": [
-                                "bolivar-cartagena-01"
+                                "bolivar-cartagena-01",
+                                "bolivar-cartagena-03",
+                                "bolivar-cartagena-02"
                             ]
                         },
                         "audio-video": {
@@ -2503,7 +2460,8 @@
                         },
                         "casa-inteligente": {
                             "stores": [
-                                "bolivar-cartagena-02"
+                                "bolivar-cartagena-02",
+                                "bolivar-cartagena-01"
                             ]
                         },
                         "cuidado-personal": {
@@ -2514,24 +2472,27 @@
                         "dispensadores": {
                             "stores": [
                                 "bolivar-cartagena-02",
-                                "bolivar-cartagena-01"
+                                "bolivar-cartagena-01",
+                                "bolivar-cartagena-03"
                             ]
                         },
                         "ferreteria": {
                             "stores": [
-                                "bolivar-cartagena-02"
+                                "bolivar-cartagena-01"
                             ]
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
                                 "bolivar-cartagena-02",
-                                "bolivar-cartagena-01"
+                                "bolivar-cartagena-01",
+                                "bolivar-cartagena-03"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
                                 "bolivar-cartagena-02",
-                                "bolivar-cartagena-01"
+                                "bolivar-cartagena-01",
+                                "bolivar-cartagena-03"
                             ]
                         },
                         "pequenos-electrodomesticos": {
@@ -2543,11 +2504,24 @@
                         "refrigeracion": {
                             "stores": [
                                 "bolivar-cartagena-01",
-                                "bolivar-cartagena-02"
+                                "bolivar-cartagena-02",
+                                "bolivar-cartagena-03"
                             ]
                         },
                         "tabletas": {
                             "stores": [
+                                "bolivar-cartagena-01"
+                            ]
+                        },
+                        "accesorios": {
+                            "stores": [
+                                "bolivar-cartagena-02",
+                                "bolivar-cartagena-01"
+                            ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
+                                "bolivar-cartagena-02",
                                 "bolivar-cartagena-01"
                             ]
                         }
@@ -2567,21 +2541,6 @@
                                 "bolivar-magangue"
                             ]
                         },
-                        "dispensadores": {
-                            "stores": [
-                                "bolivar-magangue"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "bolivar-magangue"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "bolivar-magangue"
-                            ]
-                        },
                         "pequenos-electrodomesticos": {
                             "stores": [
                                 "bolivar-magangue"
@@ -2595,6 +2554,66 @@
                         "tabletas": {
                             "stores": [
                                 "bolivar-magangue"
+                            ]
+                        },
+                        "ferreteria": {
+                            "stores": [
+                                "bolivar-magangue"
+                            ]
+                        },
+                        "casa-inteligente": {
+                            "stores": [
+                                "bolivar-magangue"
+                            ]
+                        }
+                    }
+                },
+                "carmen-de-bolivar": {
+                    "name": "Carmen de Bolívar",
+                    "categories": {
+                        "audio-video": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "refrigeracion": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "casa-inteligente": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
+                            ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
+                                "bolivar-carmen-de-bolivar-01"
                             ]
                         }
                     }
@@ -2620,17 +2639,20 @@
                         },
                         "dispensadores": {
                             "stores": [
-                                "boyaca-duitama-03"
+                                "boyaca-duitama-03",
+                                "boyaca-duitama-02"
                             ]
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "boyaca-duitama-03"
+                                "boyaca-duitama-03",
+                                "boyaca-duitama-02"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
-                                "boyaca-duitama-03"
+                                "boyaca-duitama-03",
+                                "boyaca-duitama-02"
                             ]
                         },
                         "pequenos-electrodomesticos": {
@@ -2641,7 +2663,8 @@
                         },
                         "refrigeracion": {
                             "stores": [
-                                "boyaca-duitama-03"
+                                "boyaca-duitama-03",
+                                "boyaca-duitama-02"
                             ]
                         }
                     }
@@ -2652,7 +2675,8 @@
                     "categories": {
                         "audio-video": {
                             "stores": [
-                                "boyaca-tunja-01"
+                                "boyaca-tunja-01",
+                                "boyaca-tunja-02"
                             ]
                         },
                         "grandes-electrodomesticos": {
@@ -2666,6 +2690,48 @@
                             ]
                         },
                         "refrigeracion": {
+                            "stores": [
+                                "boyaca-tunja-01",
+                                "boyaca-tunja-02"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "boyaca-tunja-02",
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "telefonia-celular": {
+                            "stores": [
+                                "boyaca-tunja-02"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
+                            "stores": [
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "accesorios": {
+                            "stores": [
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "iluminacion": {
+                            "stores": [
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "casa-inteligente": {
+                            "stores": [
+                                "boyaca-tunja-01"
+                            ]
+                        },
+                        "smart-home-menores": {
                             "stores": [
                                 "boyaca-tunja-01"
                             ]
@@ -2762,11 +2828,6 @@
                                 "caldas-manizales"
                             ]
                         },
-                        "refrigeracion": {
-                            "stores": [
-                                "caldas-manizales"
-                            ]
-                        },
                         "smart-home-menores": {
                             "stores": [
                                 "caldas-manizales"
@@ -2858,44 +2919,12 @@
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "caqueta-florencia-01",
                                 "caqueta-florencia-03"
                             ]
                         },
                         "tabletas": {
                             "stores": [
                                 "caqueta-florencia-03"
-                            ]
-                        }
-                    }
-                },
-                "san-vicente-caguan": {
-                    "areaCode": 2,
-                    "name": "San Vicente del Caguán",
-                    "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "caqueta-san-vicente-caguan-01"
-                            ]
-                        },
-                        "audio-video": {
-                            "stores": [
-                                "caqueta-san-vicente-caguan-01"
-                            ]
-                        },
-                        "ferreteria": {
-                            "stores": [
-                                "caqueta-san-vicente-caguan-01"
-                            ]
-                        },
-                        "iluminacion": {
-                            "stores": [
-                                "caqueta-san-vicente-caguan-01"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "caqueta-san-vicente-caguan-01"
                             ]
                         }
                     }
@@ -3052,7 +3081,8 @@
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "cauca-popayan-02"
+                                "cauca-popayan-02",
+                                "cauca-popayan-01"
                             ]
                         },
                         "tabletas": {
@@ -3135,6 +3165,11 @@
                             "stores": [
                                 "cesar-aguachica"
                             ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
+                                "cesar-aguachica"
+                            ]
                         }
                     }
                 },
@@ -3206,6 +3241,11 @@
                             "stores": [
                                 "cesar-bosconia"
                             ]
+                        },
+                        "ferreteria": {
+                            "stores": [
+                                "cesar-bosconia"
+                            ]
                         }
                     }
                 },
@@ -3221,7 +3261,6 @@
                         },
                         "aires-acondicionados": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
@@ -3233,7 +3272,6 @@
                         },
                         "casa-inteligente": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
@@ -3245,7 +3283,6 @@
                         },
                         "dispensadores": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
@@ -3256,37 +3293,32 @@
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
                         "iluminacion": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
                         "refrigeracion": {
                             "stores": [
-                                "cesar-valledupar-01",
                                 "cesar-valledupar-02"
                             ]
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "cesar-valledupar-01"
+                                "cesar-valledupar-02"
                             ]
                         },
                         "tabletas": {
@@ -3440,7 +3472,8 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "cordoba-monteria-03"
+                                "cordoba-monteria-03",
+                                "cordoba-monteria-01"
                             ]
                         },
                         "aires-acondicionados": {
@@ -3507,6 +3540,12 @@
                         },
                         "tabletas": {
                             "stores": [
+                                "cordoba-monteria-03",
+                                "cordoba-monteria-01"
+                            ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
                                 "cordoba-monteria-03"
                             ]
                         }
@@ -3516,27 +3555,7 @@
                     "areaCode": 4,
                     "name": "Montelibano",
                     "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "cordoba-montelibano"
-                            ]
-                        },
                         "audio-video": {
-                            "stores": [
-                                "cordoba-montelibano"
-                            ]
-                        },
-                        "casa-inteligente": {
-                            "stores": [
-                                "cordoba-montelibano"
-                            ]
-                        },
-                        "iluminacion": {
-                            "stores": [
-                                "cordoba-montelibano"
-                            ]
-                        },
-                        "smart-home-menores": {
                             "stores": [
                                 "cordoba-montelibano"
                             ]
@@ -3572,12 +3591,12 @@
                                 "cordoba-planetarica"
                             ]
                         },
-                        "lavadoras": {
+                        "pequenos-electrodomesticos": {
                             "stores": [
                                 "cordoba-planetarica"
                             ]
                         },
-                        "pequenos-electrodomesticos": {
+                        "dispensadores": {
                             "stores": [
                                 "cordoba-planetarica"
                             ]
@@ -3609,7 +3628,8 @@
                                 "bogota-01",
                                 "bogota-02",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "aires-acondicionados": {
@@ -3617,7 +3637,8 @@
                                 "bogota-01",
                                 "bogota-02",
                                 "bogota-09",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "audio-video": {
@@ -3628,16 +3649,17 @@
                                 "bogota-04",
                                 "bogota-10",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "casa-inteligente": {
                             "stores": [
                                 "bogota-01",
                                 "bogota-02",
-                                "bogota-10",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "cuidado-personal": {
@@ -3653,20 +3675,23 @@
                                 "bogota-02",
                                 "bogota-10",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "ferreteria": {
                             "stores": [
                                 "bogota-01",
                                 "bogota-02",
-                                "bogota-11"
+                                "bogota-11",
+                                "bogota-13"
                             ]
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
                                 "bogota-09",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "iluminacion": {
@@ -3680,7 +3705,8 @@
                         "lavadoras": {
                             "stores": [
                                 "bogota-09",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "pequenos-electrodomesticos": {
@@ -3689,22 +3715,24 @@
                                 "bogota-02",
                                 "bogota-07",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "refrigeracion": {
                             "stores": [
                                 "bogota-09",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "smart-home-menores": {
                             "stores": [
                                 "bogota-01",
                                 "bogota-02",
-                                "bogota-10",
                                 "bogota-11",
-                                "bogota-12"
+                                "bogota-12",
+                                "bogota-13"
                             ]
                         },
                         "tabletas": {
@@ -3712,7 +3740,8 @@
                                 "bogota-01",
                                 "bogota-02",
                                 "bogota-10",
-                                "bogota-11"
+                                "bogota-11",
+                                "bogota-13"
                             ]
                         },
                         "telefonia-celular": {
@@ -3765,7 +3794,8 @@
                         },
                         "audio-video": {
                             "stores": [
-                                "cundinamarca-girardot"
+                                "cundinamarca-girardot",
+                                "cundinamarca-girardot-02"
                             ]
                         },
                         "casa-inteligente": {
@@ -3849,11 +3879,6 @@
                                 "cundinamarca-sesquile"
                             ]
                         },
-                        "smart-home-menores": {
-                            "stores": [
-                                "cundinamarca-sesquile"
-                            ]
-                        },
                         "tabletas": {
                             "stores": [
                                 "cundinamarca-sesquile"
@@ -3864,7 +3889,7 @@
             }
         },
         "guajira": {
-            "name": "Guajira",
+            "name": "La Guajira",
             "cities": {
                 "rioacha": {
                     "areaCode": 5,
@@ -3978,12 +4003,38 @@
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
-                                "huila-garzon"
+                                "huila-garzon",
+                                "huila-garzon-02"
                             ]
                         },
                         "smart-home-menores": {
                             "stores": [
                                 "huila-garzon"
+                            ]
+                        },
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "huila-garzon-02"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "huila-garzon-02"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "huila-garzon-02"
+                            ]
+                        },
+                        "refrigeracion": {
+                            "stores": [
+                                "huila-garzon-02"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "huila-garzon-02"
                             ]
                         }
                     }
@@ -4188,7 +4239,8 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         },
                         "aires-acondicionados": {
@@ -4205,7 +4257,8 @@
                         },
                         "casa-inteligente": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         },
                         "cuidado-personal": {
@@ -4221,7 +4274,8 @@
                         },
                         "ferreteria": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         },
                         "grandes-electrodomesticos": {
@@ -4232,7 +4286,8 @@
                         },
                         "iluminacion": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         },
                         "lavadoras": {
@@ -4255,12 +4310,14 @@
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         },
                         "tabletas": {
                             "stores": [
-                                "magdalena-santamarta"
+                                "magdalena-santamarta",
+                                "magdalena-santamarta-2"
                             ]
                         }
                     }
@@ -4450,6 +4507,16 @@
                             "stores": [
                                 "narino-ipiales-01"
                             ]
+                        },
+                        "ferreteria": {
+                            "stores": [
+                                "narino-ipiales-01"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "narino-ipiales-01"
+                            ]
                         }
                     }
                 },
@@ -4459,95 +4526,90 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "narino-pasto-01",
                                 "narino-pasto-02",
-                                "narino-pasto-03"
+                                "narino-pasto-03",
+                                "narino-pasto-04"
                             ]
                         },
                         "aires-acondicionados": {
                             "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-03"
+                                "narino-pasto-04"
                             ]
                         },
                         "audio-video": {
                             "stores": [
-                                "narino-pasto-01",
                                 "narino-pasto-02",
-                                "narino-pasto-03"
+                                "narino-pasto-03",
+                                "narino-pasto-04"
                             ]
                         },
                         "casa-inteligente": {
                             "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-02",
-                                "narino-pasto-03"
+                                "narino-pasto-03",
+                                "narino-pasto-04"
                             ]
                         },
                         "cuidado-personal": {
                             "stores": [
-                                "narino-pasto-01",
                                 "narino-pasto-02",
                                 "narino-pasto-03"
                             ]
                         },
                         "dispensadores": {
                             "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-02"
+                                "narino-pasto-04"
                             ]
                         },
                         "ferreteria": {
                             "stores": [
-                                "narino-pasto-01",
                                 "narino-pasto-02",
+                                "narino-pasto-03",
+                                "narino-pasto-04"
+                            ]
+                        },
+                        "iluminacion": {
+                            "stores": [
+                                "narino-pasto-03",
+                                "narino-pasto-04"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
+                            "stores": [
+                                "narino-pasto-02",
+                                "narino-pasto-03",
+                                "narino-pasto-04"
+                            ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
+                                "narino-pasto-03",
+                                "narino-pasto-04"
+                            ]
+                        },
+                        "tabletas": {
+                            "stores": [
+                                "narino-pasto-03",
+                                "narino-pasto-04"
+                            ]
+                        },
+                        "telefonia-celular": {
+                            "stores": [
                                 "narino-pasto-03"
                             ]
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "narino-pasto-01"
-                            ]
-                        },
-                        "iluminacion": {
-                            "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-03"
+                                "narino-pasto-04"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
-                                "narino-pasto-01"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-02",
-                                "narino-pasto-03"
+                                "narino-pasto-04"
                             ]
                         },
                         "refrigeracion": {
                             "stores": [
-                                "narino-pasto-01"
-                            ]
-                        },
-                        "smart-home-menores": {
-                            "stores": [
-                                "narino-pasto-01",
-                                "narino-pasto-02",
-                                "narino-pasto-03"
-                            ]
-                        },
-                        "tabletas": {
-                            "stores": [
-                                "narino-pasto-03"
-                            ]
-                        },
-                        "telefonia-celular": {
-                            "stores": [
-                                "narino-pasto-02",
-                                "narino-pasto-03"
+                                "narino-pasto-04"
                             ]
                         }
                     }
@@ -4563,7 +4625,8 @@
                         },
                         "ferreteria": {
                             "stores": [
-                                "narino-tumaco-2"
+                                "narino-tumaco-2",
+                                "narino-tumaco-01"
                             ]
                         },
                         "grandes-electrodomesticos": {
@@ -4578,10 +4641,47 @@
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
-                                "narino-tumaco-2"
+                                "narino-tumaco-2",
+                                "narino-tumaco-01"
                             ]
                         },
                         "refrigeracion": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "iluminacion": {
+                            "stores": [
+                                "narino-tumaco-2",
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "tabletas": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "accesorios": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "casa-inteligente": {
+                            "stores": [
+                                "narino-tumaco-01"
+                            ]
+                        },
+                        "smart-home-menores": {
                             "stores": [
                                 "narino-tumaco-01"
                             ]
@@ -4882,27 +4982,23 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "audio-video": {
                             "stores": [
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "casa-inteligente": {
                             "stores": [
                                 "risaralda-pereira-01",
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "cuidado-personal": {
                             "stores": [
-                                "risaralda-pereira-01",
-                                "risaralda-pereira-02"
+                                "risaralda-pereira-01"
                             ]
                         },
                         "dispensadores": {
@@ -4913,150 +5009,28 @@
                         "ferreteria": {
                             "stores": [
                                 "risaralda-pereira-01",
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "iluminacion": {
                             "stores": [
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
                                 "risaralda-pereira-01",
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "smart-home-menores": {
                             "stores": [
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
                             ]
                         },
                         "tabletas": {
                             "stores": [
-                                "risaralda-pereira-02",
                                 "risaralda-pereira-03"
-                            ]
-                        },
-                        "telefonia-celular": {
-                            "stores": [
-                                "risaralda-pereira-02"
-                            ]
-                        }
-                    }
-                },
-                "dosquebradas": {
-                    "areaCode": 6,
-                    "name": "Dosquebradas",
-                    "categories": {
-                        "aires-acondicionados": {
-                            "stores": [
-                                "risaralda-santa-rosa-de-cabal"
-                            ]
-                        },
-                        "dispensadores": {
-                            "stores": [
-                                "risaralda-santa-rosa-de-cabal"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "risaralda-santa-rosa-de-cabal"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "risaralda-santa-rosa-de-cabal"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "risaralda-santa-rosa-de-cabal"
-                            ]
-                        }
-                    }
-                }
-            }
-        },
-        "san-andres": {
-            "name": "San Andrés",
-            "cities": {
-                "san-andres-islas": {
-                    "areaCode": 8,
-                    "name": "San Andrés Islas",
-                    "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "aires-acondicionados": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "audio-video": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "casa-inteligente": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "cuidado-personal": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "dispensadores": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "ferreteria": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "iluminacion": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "smart-home-menores": {
-                            "stores": [
-                                "san-andres"
-                            ]
-                        },
-                        "tabletas": {
-                            "stores": [
-                                "san-andres"
                             ]
                         }
                     }
@@ -5103,72 +5077,6 @@
                         "smart-home-menores": {
                             "stores": [
                                 "santander-barbosa"
-                            ]
-                        }
-                    }
-                },
-                "barrancabermeja": {
-                    "areaCode": 7,
-                    "name": "Barrancabermeja",
-                    "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "aires-acondicionados": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "audio-video": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "casa-inteligente": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "dispensadores": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "ferreteria": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "smart-home-menores": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
-                            ]
-                        },
-                        "tabletas": {
-                            "stores": [
-                                "santander-barrancabermeja-01"
                             ]
                         }
                     }
@@ -5356,6 +5264,91 @@
                             ]
                         }
                     }
+                },
+                "barrancabermeja": {
+                    "name": "Barrancabermeja",
+                    "categories": {
+                        "audio-video": {
+                            "stores": [
+                                "santander-barrancabermeja-02"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
+                            "stores": [
+                                "santander-barrancabermeja-02"
+                            ]
+                        },
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "santander-barrancabermeja-03"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "santander-barrancabermeja-03"
+                            ]
+                        }
+                    }
+                },
+                "cimitarra": {
+                    "name": "Cimitarra",
+                    "categories": {
+                        "audio-video": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "grandes-electrodomesticos": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "lavadoras": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "pequenos-electrodomesticos": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "ferreteria": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "refrigeracion": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "accesorios": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "dispensadores": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "casa-inteligente": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        },
+                        "smart-home-menores": {
+                            "stores": [
+                                "santander-cimitarra-01"
+                            ]
+                        }
+                    }
                 }
             }
         },
@@ -5368,7 +5361,6 @@
                     "categories": {
                         "accesorios": {
                             "stores": [
-                                "sucre-sincelejo-01",
                                 "sucre-sincelejo-02"
                             ]
                         },
@@ -5409,7 +5401,6 @@
                         },
                         "iluminacion": {
                             "stores": [
-                                "sucre-sincelejo-01",
                                 "sucre-sincelejo-02"
                             ]
                         },
@@ -5429,6 +5420,11 @@
                             ]
                         },
                         "tabletas": {
+                            "stores": [
+                                "sucre-sincelejo-02"
+                            ]
+                        },
+                        "smart-home-menores": {
                             "stores": [
                                 "sucre-sincelejo-02"
                             ]
@@ -5475,7 +5471,6 @@
                         },
                         "dispensadores": {
                             "stores": [
-                                "tolima-ibague",
                                 "tolima-ibague-2"
                             ]
                         },
@@ -5498,7 +5493,6 @@
                         },
                         "lavadoras": {
                             "stores": [
-                                "tolima-ibague",
                                 "tolima-ibague-2"
                             ]
                         },
@@ -5522,11 +5516,6 @@
                         "tabletas": {
                             "stores": [
                                 "tolima-ibague",
-                                "tolima-ibague-2"
-                            ]
-                        },
-                        "telefonia-celular": {
-                            "stores": [
                                 "tolima-ibague-2"
                             ]
                         }
@@ -5541,91 +5530,44 @@
                     "areaCode": 2,
                     "name": "Cali",
                     "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "valle-cauca-cali-04"
-                            ]
-                        },
-                        "aires-acondicionados": {
-                            "stores": [
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
-                            ]
-                        },
                         "audio-video": {
                             "stores": [
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
-                            ]
-                        },
-                        "casa-inteligente": {
-                            "stores": [
-                                "valle-cauca-cali-04"
+                                "valle-cauca-cali-06",
+                                "valle-cauca-cali-08",
+                                "valle-cauca-cali-01"
                             ]
                         },
                         "cuidado-personal": {
                             "stores": [
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
-                            ]
-                        },
-                        "dispensadores": {
-                            "stores": [
-                                "valle-cauca-cali-04",
                                 "valle-cauca-cali-06"
                             ]
                         },
                         "ferreteria": {
                             "stores": [
-                                "valle-cauca-cali-04",
                                 "valle-cauca-cali-06",
                                 "valle-cauca-cali-07"
                             ]
                         },
                         "grandes-electrodomesticos": {
                             "stores": [
-                                "valle-cauca-cali-01",
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
+                                "valle-cauca-cali-01"
                             ]
                         },
                         "iluminacion": {
                             "stores": [
-                                "valle-cauca-cali-04",
                                 "valle-cauca-cali-07"
                             ]
                         },
                         "lavadoras": {
                             "stores": [
-                                "valle-cauca-cali-01",
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
+                                "valle-cauca-cali-01"
                             ]
                         },
                         "pequenos-electrodomesticos": {
                             "stores": [
-                                "valle-cauca-cali-01",
-                                "valle-cauca-cali-04",
                                 "valle-cauca-cali-05",
                                 "valle-cauca-cali-06",
                                 "valle-cauca-cali-07"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "valle-cauca-cali-01",
-                                "valle-cauca-cali-04",
-                                "valle-cauca-cali-06"
-                            ]
-                        },
-                        "smart-home-menores": {
-                            "stores": [
-                                "valle-cauca-cali-04"
-                            ]
-                        },
-                        "tabletas": {
-                            "stores": [
-                                "valle-cauca-cali-04"
                             ]
                         }
                     }
@@ -5717,57 +5659,6 @@
                         }
                     }
                 },
-                "roldanillo": {
-                    "areaCode": 2,
-                    "name": "Roldanillo",
-                    "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "audio-video": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "cuidado-personal": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "dispensadores": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        },
-                        "tabletas": {
-                            "stores": [
-                                "valle-cauca-roldanillo"
-                            ]
-                        }
-                    }
-                },
                 "tulua": {
                     "areaCode": 2,
                     "name": "Tuluá",
@@ -5793,11 +5684,6 @@
                             ]
                         },
                         "iluminacion": {
-                            "stores": [
-                                "valle-cauca-tulua"
-                            ]
-                        },
-                        "lavadoras": {
                             "stores": [
                                 "valle-cauca-tulua"
                             ]
@@ -5884,105 +5770,78 @@
                             ]
                         }
                     }
-                },
-                "jamundi": {
-                    "areaCode": 2,
-                    "name": "Jamundí",
+                }
+            }
+        },
+        "arauca": {
+            "name": "Arauca",
+            "cities": {
+                "arauca": {
+                    "name": "Arauca",
                     "categories": {
-                        "accesorios": {
-                            "stores": [
-                                "valle-cauca-jamundi"
-                            ]
-                        },
                         "audio-video": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "cuidado-personal": {
+                        "grandes-electrodomesticos": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "dispensadores": {
+                        "lavadoras": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "iluminacion": {
+                        "pequenos-electrodomesticos": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
+                            ]
+                        },
+                        "aires-acondicionados": {
+                            "stores": [
+                                "arauca-arauca-01"
                             ]
                         },
                         "ferreteria": {
                             "stores": [
-                                "valle-cauca-jamundi"
-                            ]
-                        },
-                        "grandes-electrodomesticos": {
-                            "stores": [
-                                "valle-cauca-jamundi"
-                            ]
-                        },
-                        "lavadoras": {
-                            "stores": [
-                                "valle-cauca-jamundi"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
                         },
                         "refrigeracion": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "smart-home-menores": {
+                        "tabletas": {
                             "stores": [
-                                "valle-cauca-jamundi"
+                                "arauca-arauca-01"
                             ]
-                        }
-                    }
-                }
-            }
-        },
-        "vichada": {
-            "name": "Vichada",
-            "cities": {
-                "puerto-carreno": {
-                    "areaCode": 8,
-                    "name": "Puerto Carreño",
-                    "categories": {
-                        "aires-acondicionados": {
+                        },
+                        "accesorios": {
                             "stores": [
-                                "vichada-puerto-carreno"
+                                "arauca-arauca-01"
+                            ]
+                        },
+                        "iluminacion": {
+                            "stores": [
+                                "arauca-arauca-01"
                             ]
                         },
                         "dispensadores": {
                             "stores": [
-                                "vichada-puerto-carreno"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "grandes-electrodomesticos": {
+                        "casa-inteligente": {
                             "stores": [
-                                "vichada-puerto-carreno"
+                                "arauca-arauca-01"
                             ]
                         },
-                        "lavadoras": {
+                        "smart-home-menores": {
                             "stores": [
-                                "vichada-puerto-carreno"
-                            ]
-                        },
-                        "pequenos-electrodomesticos": {
-                            "stores": [
-                                "vichada-puerto-carreno"
-                            ]
-                        },
-                        "refrigeracion": {
-                            "stores": [
-                                "vichada-puerto-carreno"
+                                "arauca-arauca-01"
                             ]
                         }
                     }
